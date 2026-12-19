@@ -1,0 +1,1398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《救急方》구급방（朝鮮時代抄本，韓國國立韓文博物館，한구 333） / Gugeupbang — A Korean Manuscript on Emergency Care in Hangul and Hanja</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25422631</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>국립한글박물관 소장, 구급방(필사본), 한구 333, OT2019-S027-F01-T0010. 공공누리 제1유형(출처표시). 원본을 전사하고 편집함. <ref target="https://archives.hangeul.go.kr/ko/M000000591/archv/ot/view?rcrdId=10748">한구 333</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字，｜分隔雙行。閱讀本用括號合讀小字。保留舊諺文，不轉寫為現代韓語，不補現代標點。 ab represents a vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>救急方</head><pb n="001" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126780"/>
+<pb n="002" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126781"/>
+<pb n="003" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126782"/>
+<ab xml:id="c003R01" type="entry" n="R01">○救急方目錄</ab>
+<ab xml:id="c003R02" type="entry" n="R02">○一頭</ab>
+<ab xml:id="c003R03" type="entry" n="R03">○二面</ab>
+<ab xml:id="c003R04" type="entry" n="R04">○三耳</ab>
+<ab xml:id="c003R05" type="entry" n="R05">○四目</ab>
+<ab xml:id="c003R06" type="entry" n="R06">○五口</ab>
+<ab xml:id="c003R07" type="entry" n="R07">○六舌</ab>
+<ab xml:id="c003R08" type="entry" n="R08">○七齒</ab>
+<ab xml:id="c003R09" type="entry" n="R09">○八鼻</ab>
+<ab xml:id="c003R10" type="entry" n="R10">○九衄血</ab>
+<ab xml:id="c003R11" type="entry" n="R11">●四十嘔吐</ab>
+<ab xml:id="c003R12" type="entry" n="R12">●四一吐血</ab>
+<ab xml:id="c003R13" type="entry" n="R13">○四二反胃</ab>
+<ab xml:id="c003R14" type="entry" n="R14">○四三消渴</ab>
+<ab xml:id="c003R15" type="entry" n="R15">○四々浮腫</ab>
+<ab xml:id="c003R16" type="entry" n="R16">○四五黃疸</ab>
+<ab xml:id="c003R17" type="entry" n="R17">○四六婦人</ab>
+<ab xml:id="c003R18" type="entry" n="R18">○四七乳</ab>
+<ab xml:id="c003R19" type="entry" n="R19">○四八小兒</ab>
+<ab xml:id="c003R20" type="entry" n="R20">○八十睡眠</ab>
+<ab xml:id="c003R21" type="entry" n="R21">○八一汗症</ab>
+<ab xml:id="c003R22" type="entry" n="R22">○八二健忘</ab>
+<ab xml:id="c003R23" type="entry" n="R23">○八三使酒</ab>
+<ab xml:id="c003R24" type="entry" n="R24">○八四禁酒</ab>
+<pb n="004" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126783"/>
+<ab xml:id="c004R01" type="entry" n="R01">●十咽喉</ab>
+<ab xml:id="c004R02" type="entry" n="R02">○十一頸項</ab>
+<ab xml:id="c004R03" type="entry" n="R03">○十二朔</ab>
+<ab xml:id="c004R04" type="entry" n="R04">○十三脇</ab>
+<ab xml:id="c004R05" type="entry" n="R05">○十四腹</ab>
+<ab xml:id="c004R06" type="entry" n="R06">○十五霍亂</ab>
+<ab xml:id="c004R07" type="entry" n="R07">○十六手臂</ab>
+<ab xml:id="c004R08" type="entry" n="R08">○十七腰背</ab>
+<ab xml:id="c004R09" type="entry" n="R09">○十八脚足</ab>
+<ab xml:id="c004R10" type="entry" n="R10">○十九大小便</ab>
+<ab xml:id="c004R11" type="entry" n="R11">○四九瘵疾</ab>
+<ab xml:id="c004R12" type="entry" n="R12">○五十勞傷</ab>
+<ab xml:id="c004R13" type="entry" n="R13">○五一虛勞</ab>
+<ab xml:id="c004R14" type="entry" n="R14">○五二陰虛火</ab>
+<ab xml:id="c004R15" type="entry" n="R15">○五三夢泄</ab>
+<ab xml:id="c004R16" type="entry" n="R16">○五四陰陽易</ab>
+<ab xml:id="c004R17" type="entry" n="R17">○五々的呼</ab>
+<ab xml:id="c004R18" type="entry" n="R18">○五六瘧疾</ab>
+<ab xml:id="c004R19" type="entry" n="R19">○五七卒狂</ab>
+<ab xml:id="c004R20" type="entry" n="R20">○五八癲癎</ab>
+<pb n="005" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126784"/>
+<ab xml:id="c005R01" type="entry" n="R01">○二十淋疾</ab>
+<ab xml:id="c005R02" type="entry" n="R02">○二一痢疾</ab>
+<ab xml:id="c005R03" type="entry" n="R03">○二々痔疾</ab>
+<ab xml:id="c005R04" type="entry" n="R04">○二三疝症</ab>
+<ab xml:id="c005R05" type="entry" n="R05">○二四風</ab>
+<ab xml:id="c005R06" type="entry" n="R06">○二五破傷角弓</ab>
+<ab xml:id="c005R07" type="entry" n="R07">○二六寒</ab>
+<ab xml:id="c005R08" type="entry" n="R08">○二七暑</ab>
+<ab xml:id="c005R09" type="entry" n="R09">○二八濕</ab>
+<ab xml:id="c005R10" type="entry" n="R10">○二九火</ab>
+<ab xml:id="c005R11" type="entry" n="R11">○五九邪祟</ab>
+<ab xml:id="c005R12" type="entry" n="R12">○六十轉筋</ab>
+<ab xml:id="c005R13" type="entry" n="R13">○六一瘀血</ab>
+<ab xml:id="c005R14" type="entry" n="R14">○六二打搏傷</ab>
+<ab xml:id="c005R15" type="entry" n="R15">○六三筋斷骨折</ab>
+<ab xml:id="c005R16" type="entry" n="R16">○六四金創傷</ab>
+<ab xml:id="c005R17" type="entry" n="R17">○六五諸刺傷</ab>
+<ab xml:id="c005R18" type="entry" n="R18">○六々火爛</ab>
+<ab xml:id="c005R19" type="entry" n="R19">○六七自縊</ab>
+<ab xml:id="c005R20" type="entry" n="R20">○六八溺水死</ab>
+<pb n="006" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126785"/>
+<ab xml:id="c006R01" type="entry" n="R01">○三十痰</ab>
+<ab xml:id="c006R02" type="entry" n="R02">○三一瘟疫</ab>
+<ab xml:id="c006R03" type="entry" n="R03">○三二診脉</ab>
+<ab xml:id="c006R04" type="entry" n="R04">○三々察色</ab>
+<ab xml:id="c006R05" type="entry" n="R05">○三四咳嗽</ab>
+<ab xml:id="c006R06" type="entry" n="R06">○三五飲食</ab>
+<ab xml:id="c006R07" type="entry" n="R07">○三六積聚</ab>
+<ab xml:id="c006R08" type="entry" n="R08">○三七關格</ab>
+<ab xml:id="c006R09" type="entry" n="R09">○三八怔忡</ab>
+<ab xml:id="c006R10" type="entry" n="R10">○三九怔忡驚悸</ab>
+<ab xml:id="c006R11" type="entry" n="R11">○六九凍死</ab>
+<ab xml:id="c006R12" type="entry" n="R12">○七十窒塞</ab>
+<ab xml:id="c006R13" type="entry" n="R13">○七一中惡</ab>
+<ab xml:id="c006R14" type="entry" n="R14">○七二夢魘</ab>
+<ab xml:id="c006R15" type="entry" n="R15">○七三行房急死</ab>
+<ab xml:id="c006R16" type="entry" n="R16">○七四骨梗</ab>
+<ab xml:id="c006R17" type="entry" n="R17">○七五食毒藥毒</ab>
+<ab xml:id="c006R18" type="entry" n="R18">○七六諸獸咬傷</ab>
+<ab xml:id="c006R19" type="entry" n="R19">○七八蟲毒</ab>
+<ab xml:id="c006R20" type="entry" n="R20">○七九腎氣痢疾</ab>
+<pb n="007" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126786"/>
+<pb n="008" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126787"/>
+<pb n="009" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126788"/>
+<ab xml:id="c009R01" type="column" n="R01">救急方</ab>
+<ab xml:id="c009R02" type="column" n="R02">遐方貧賤之人家有急病若以重貴之材難</ab>
+<ab xml:id="c009R03" type="column" n="R03">得之物治之則未免奈何之歎莫及之悔矣故參</ab>
+<ab xml:id="c009R04" type="column" n="R04">考諸方擇以房門外籬下庭畔昆虫草木細々</ab>
+<ab xml:id="c009R05" type="column" n="R05">塵土無價易得之藥集成一篇名曰救急方</ab>
+<ab xml:id="c009R06" type="column" n="R06">一頭　頭者諸陽所會處多因風火挾痰氣血</ab>
+<ab xml:id="c009R07" type="column" n="R07">欝遏而痛發頭目眩暈等症疾因火動經</ab>
+<ab xml:id="c009R08" type="column" n="R08">曰頭上無冷痛也</ab>
+<ab xml:id="c009R09" type="column" n="R09">頭痛의ᄂᆞᆫ首쳐비노ᄅᆡ을<hi rend="small">正月｜鳴也</hi>살마먹고살문물의</ab>
+<ab xml:id="c009R10" type="column" n="R10">멀리삼기을여러날ᄒᆞ라百會穴과神聰穴을ᄯᅳ</ab>
+<pb n="010" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126789"/>
+<ab xml:id="c010R01" type="column" n="R01">고當陽과太陽針出血ᄒᆞ고曲池와陷谷을針ᄒᆞ</ab>
+<ab xml:id="c010R02" type="column" n="R02">여괴<unclear>슌</unclear>이살문물에밋발을너어ᄌᆞ려물리삼</ab>
+<ab xml:id="c010R03" type="column" n="R03">기을발로ᄒᆞ라黑猫皮揮項乙長着○水獺生</ab>
+<ab xml:id="c010R04" type="column" n="R04">皮與血을着頭○桑豆盛于枕中枕之○고</ab>
+<ab xml:id="c010R05" type="column" n="R05">삼뿟치乙구어먹으면신효ᄒᆞ니라○소곰五</ab>
+<ab xml:id="c010R06" type="column" n="R06">外乙숫을쳐굴에복가버즘지의녀쳐말이</ab>
+<ab xml:id="c010R07" type="column" n="R07">乙ᄊᆞ고슘지면即效</ab>
+<ab xml:id="c010R08" type="column" n="R08">便頭痛風火挾痰ᄒᆞ여시니웃염디로針之</ab>
+<ab xml:id="c010R09" type="column" n="R09">童便三種子의真油一種子乙너어달인후</ab>
+<ab xml:id="c010R10" type="column" n="R10">의生薑汁을드려먹고슘지라</ab>
+<pb n="011" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126790"/>
+<ab xml:id="c011R01" type="column" n="R01">頭痛ᄒᆞ여니乙알커나귀을알커나ᄒᆞᄂᆞᆫ風</ab>
+<ab xml:id="c011R02" type="column" n="R02">痰이니上法ᄃᆡ로治之ᄒᆞ라△머리무거워들</ab>
+<ab xml:id="c011R03" type="column" n="R03">지못ᄒᆞᄂᆞᆫ거슨濕症이니松葉與桑葉쟝향</ab>
+<ab xml:id="c011R04" type="column" n="R04">과생麻子葉과藥艾乙ᄒᆞᆫᄃᆡ즉지여잘버벼</ab>
+<ab xml:id="c011R05" type="column" n="R05">젼우의금을올녀마리乙ᄊᆞ고슘기기乙二三</ab>
+<ab xml:id="c011R06" type="column" n="R06">次ᄒᆞ라△便頭痛芥藥和醋盛于布囊繞頭着之</ab>
+<ab xml:id="c011R07" type="column" n="R07">頭痛ᄒᆞ며몸이무겁고오한ᄒᆞᄂᆞᆫ거슨風寒頭痛</ab>
+<ab xml:id="c011R08" type="column" n="R08">이니蘇葉과薑湯乙먹고슘지라△비위여頭</ab>
+<ab xml:id="c011R09" type="column" n="R09">痛ᄒᆞᄂᆞᆫ생무우乙즙ᄂᆡ여먹고ᄯᅡ발ᄯᅳ면긔</ab>
+<ab xml:id="c011R10" type="column" n="R10">만일열며移時ᄒᆞ여頭痛ᄒᆞ며四肢가아프거</ab>
+<pb n="012" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126791"/>
+<ab xml:id="c012R01" type="column" n="R01">든木末乙덜인후의蘇葉乙너어먹으라</ab>
+<ab xml:id="c012R02" type="column" n="R02">二面　面能獨耐寒者諸陽之脉皆上頭面故也且其病</ab>
+<ab xml:id="c012R03" type="column" n="R03">專在於胃熱則面熱胃寒則面寒胃氣極虛</ab>
+<ab xml:id="c012R04" type="column" n="R04">則面如虫行</ab>
+<ab xml:id="c012R05" type="column" n="R05">面이가렵고붓ᄂᆞᆫ거슨風血이니大蛤皮乙살와塩湯</ab>
+<ab xml:id="c012R06" type="column" n="R06">調塗듯치말여위샹ᄒᆞ여면져거거든大棗와白礬</ab>
+<ab xml:id="c012R07" type="column" n="R07">乙ᄃᆞ려塗之면부종이어든葱白湯乙飲之洗之</ab>
+<ab xml:id="c012R08" type="column" n="R08">或清酒飲之</ab>
+<ab xml:id="c012R09" type="column" n="R09">三耳　耳者腎之外候腎虛而火炎上則病作或風</ab>
+<ab xml:id="c012R10" type="column" n="R10">與氣搏則燥々而鳴或因色慾或因忿怒或因</ab>
+<pb n="013" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126792"/>
+<ab xml:id="c013R01" type="column" n="R01">醉酒厚味而生病</ab>
+<ab xml:id="c013R02" type="column" n="R02">귀먹힌거슨심신병이니松葉과麻葉과皮麻子</ab>
+<ab xml:id="c013R03" type="column" n="R03">葉乙ᄒᆞᆫᄃᆡᄡᅥ어瓶에녀코물을부어瓶口을막고</ab>
+<ab xml:id="c013R04" type="column" n="R04">불에부ᄃᆡ슘쳐ᄭᅳ리여노위마기을ᄢᅡ히며헐거든</ab>
+<ab xml:id="c013R05" type="column" n="R05">고瓶口을잠긔여고굼글드려두굼나에들고</ab>
+<ab xml:id="c013R06" type="column" n="R06">김을막힌귀의ᄡᅩ이기을支難히ᄒᆞ라二三次ᄒᆞ라</ab>
+<ab xml:id="c013R07" type="column" n="R07">비암의허물乙살와작말ᄒᆞ여귀굼에불라</ab>
+<ab xml:id="c013R08" type="column" n="R08">밤셩이오좀을녀흐라오좀밧기ᄒᆞ기을乙밤셩</ab>
+<ab xml:id="c013R09" type="column" n="R09">의눈의빗최면누ᄂᆞ니좌피오좀을녀흐라</ab>
+<ab xml:id="c013R10" type="column" n="R10">生薑乙귀리에문지로면누ᄂᆞ니라△鼠膽을녀</ab>
+<pb n="014" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126793"/>
+<ab xml:id="c014R01" type="column" n="R01">흐라每月初三日前의어드라△비암당의기을녀흐라</ab>
+<ab xml:id="c014R02" type="column" n="R02">地龍乙자바白礬乙ᄢᅮ거皮麻子너아레로굴녀위</ab>
+<ab xml:id="c014R03" type="column" n="R03">녀헛다가十日이지여거든밋동乙버혀ᄡᅳ리고그물</ab>
+<ab xml:id="c014R04" type="column" n="R04">을耳의녀흐라心兪穴과耳門穴과天宦穴乙灸之</ab>
+<ab xml:id="c014R05" type="column" n="R05">腎氣虛ᄒᆞ야귀막히거든굴과鼠目太乙한ᄃᆡ살마</ab>
+<ab xml:id="c014R06" type="column" n="R06">콩이여고물갓치되거든지령쳐슬토록먹으라</ab>
+<ab xml:id="c014R07" type="column" n="R07">耳內부어알커든蒜牙乙고스라비암의허물乙살</ab>
+<ab xml:id="c014R08" type="column" n="R08">와作末ᄒᆞ야耳의블고成腫ᄒᆞ야물이거든枯</ab>
+<ab xml:id="c014R09" type="column" n="R09">白礬乙末녀흐라오ᄃᆡ아푸지아니ᄒᆞ고々름나거</ab>
+<ab xml:id="c014R10" type="column" n="R10">든동황乙<hi rend="small">삼숀의알｜속껍질</hi>복가作末ᄒᆞ야真油의마라녀</ab>
+<pb n="015" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126794"/>
+<ab xml:id="c015R01" type="column" n="R01">흐라소금을남비가마열지을뭇쳐농즙乙ᄂᆡ여</ab>
+<ab xml:id="c015R02" type="column" n="R02">耳內의바라코枯白礬末乙녀흐라</ab>
+<ab xml:id="c015R03" type="column" n="R03">귀가지위의어여말거든창셕물乙真油의게아</ab>
+<ab xml:id="c015R04" type="column" n="R04">보드라　귀의잡버러지들거든붓고도굴귀의</ab>
+<ab xml:id="c015R05" type="column" n="R05">다리고두드리라真油乙녀흐라葱汁이나薑이나</ab>
+<ab xml:id="c015R06" type="column" n="R06">녀흐라버러지죽어거든靑絲乙뭇쳐잡플만</ab>
+<ab xml:id="c015R07" type="column" n="R07">가뭇쳐너라　耳알다가못뎐히거든皮油限</ab>
+<ab xml:id="c015R08" type="column" n="R08">五日만녀흐라녀흔후의귀角百壯乙ᄯᅳ라오리</ab>
+<ab xml:id="c015R09" type="column" n="R09">가아플거시니라　귀가혹막힐ᄯᆡ도이스</ab>
+<ab xml:id="c015R10" type="column" n="R10">며혹열닐ᄯᆡ도잇ᄂᆞᆫ거슨頭風이니蒼木乙</ab>
+<pb n="016" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126795"/>
+<ab xml:id="c016R01" type="column" n="R01">ᄭᅡ가공글물녀귀의곳고구무를無數히ᄯᅳ라</ab>
+<ab xml:id="c016R02" type="column" n="R02">藥艾乙부드여恒常막아두라　耳聾의三家</ab>
+<ab xml:id="c016R03" type="column" n="R03">鍮匙熨眼　耳內若入稻麥芒刺則其穀燒煎</ab>
+<ab xml:id="c016R04" type="column" n="R04">湯洗之</ab>
+<ab xml:id="c016R05" type="column" n="R05">四目　眼爲五臟六腑之精無火不病</ab>
+<ab xml:id="c016R06" type="column" n="R06">眼疾의놉은쌀리根과楓葉乙달려시치되無時</ab>
+<ab xml:id="c016R07" type="column" n="R07">이시ᄒᆞ라此藥煎水一種子의童便一匙와白礬</ab>
+<ab xml:id="c016R08" type="column" n="R08">一太마치녀혀자조洗之　눈의白網서거든黃連</ab>
+<ab xml:id="c016R09" type="column" n="R09">末乙져져여아녀흐라吐出銀鯽乙乾作末ᄒᆞ여</ab>
+<ab xml:id="c016R10" type="column" n="R10">녀흐라　쳥명간이되거든地龍汁乙ᄂᆡ여녀흐</ab>
+<pb n="017" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126796"/>
+<ab xml:id="c017R01" type="column" n="R01">라蠅頭二十一首乙真油의ᄃᆞ려녀흐라</ab>
+<ab xml:id="c017R02" type="column" n="R02">肝兪穴百壯當陽穴七々壯灸之누른간쟝의真</ab>
+<ab xml:id="c017R03" type="column" n="R03">末기야노간이을밀문혀目의부쳐고그를牛</ab>
+<ab xml:id="c017R04" type="column" n="R04">角三百壯灸之　目의飛絲<hi rend="small">여쳔기시</hi>들거든영덕슘</ab>
+<ab xml:id="c017R05" type="column" n="R05">기법乙汁ᄂᆡ여녀흐라靑기고리乙비알ᄇᆡ고</ab>
+<ab xml:id="c017R06" type="column" n="R06">目의붓치라菖蒲根乙석가左目에잇거든右</ab>
+<ab xml:id="c017R07" type="column" n="R07">鼻孔揷右目則左鼻孔의揷之真墨가라녀</ab>
+<ab xml:id="c017R08" type="column" n="R08">녀흐면흰곳의나붓ᄭᅳᆯ거스라시쳐버라손톱</ab>
+<ab xml:id="c017R09" type="column" n="R09">을가라그갈닐녀흐라生清도녀흐라白礬흰</ab>
+<ab xml:id="c017R10" type="column" n="R10">덩이乙물을사발의녀ᄡᅩ혀乙당읍고이시면</ab>
+<pb n="018" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126797"/>
+<ab xml:id="c018R01" type="column" n="R01">실이혀로좃ᄂᆞ니라　目의가ᄅᆡ들거든桑</ab>
+<ab xml:id="c018R02" type="column" n="R02">木灰水乙담가스ᄅᆞ라분리까시들거든밀살물<hi rend="small">분</hi></ab>
+<ab xml:id="c018R03" type="column" n="R03">놋의싯고밀가스들어든물로된<unclear>다</unclear>물토시스라</ab>
+<ab xml:id="c018R04" type="column" n="R04">目시울이ᄭᅳ럽거든畓中ᄭᅳ닙을시울에부치</ab>
+<ab xml:id="c018R05" type="column" n="R05">라당이乙잇거汁ᄂᆡ여시초라소곰도문ᄭᅳ지라</ab>
+<ab xml:id="c018R06" type="column" n="R06">熊膽즙의和<hi rend="small">ᄒᆞ</hi>ᄒᆞ여도라大蛤皮燒灰和醋塗</ab>
+<ab xml:id="c018R07" type="column" n="R07">之녀름의濕熱노眼疾ᄒᆞ거든燒酒洗之風熱노</ab>
+<ab xml:id="c018R08" type="column" n="R08">眼疾ᄒᆞ거든地龍汁과굼벵이汁乙녀흐라馬蹄</ab>
+<ab xml:id="c018R09" type="column" n="R09">銀乙잡아다가굼도금의녀이시면나시ᄂᆞ니라</ab>
+<ab xml:id="c018R10" type="column" n="R10">牟麥刺入眼新布豆眼의ᄭᅳ리고공구혀굼벵</ab>
+<pb n="019" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126798"/>
+<ab xml:id="c019R01" type="column" n="R01">이로시스면나ᄂᆞ니라　或眼疾의노혈이잇ᄒᆞ여</ab>
+<ab xml:id="c019R02" type="column" n="R02">둔사탕乙녀흐라　눈시울이즛무르ᄂᆞᆫ거슨風</ab>
+<ab xml:id="c019R03" type="column" n="R03">火와脾胃火熱이니上下눈시울을針乙亂刺</ab>
+<ab xml:id="c019R04" type="column" n="R04">ᄒᆞ야血乙만히ᄂᆡ라熊膽和涎塗之夜明灰<hi rend="small">불져｜샹</hi></ab>
+<ab xml:id="c019R05" type="column" n="R05">乙물에우려그물로洗之淚倉乙針ᄒᆞ라</ab>
+<ab xml:id="c019R06" type="column" n="R06">눈알이便지거든머리제지의머곳地黃乙즛지</ab>
+<ab xml:id="c019R07" type="column" n="R07">여눈四面의부치라눈아ᄅᆡ드러워질게느티여</ab>
+<ab xml:id="c019R08" type="column" n="R08">거든寒水　눈알乙맛드려어실ᄃᆡ온거시제</ab>
+<ab xml:id="c019R09" type="column" n="R09">눈의든후의漸々노々아드리라　俗言눈이는</ab>
+<ab xml:id="c019R10" type="column" n="R10">제右臂손길희고빗쳐右目의ᄃᆡ이고左臂左目</ab>
+<pb n="020" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126799"/>
+<ab xml:id="c020R01" type="column" n="R01">도이러ᄒᆞ며눈닷ᄂᆞᆫ곳의三壯式灸之</ab>
+<ab xml:id="c020R02" type="column" n="R02">눈의삼셔거든桃仁을졋져가라너흐라猪</ab>
+<ab xml:id="c020R03" type="column" n="R03">膽을녀흐라본니汁乙ᄭᅧ륵달기닙녀흐라그물</ab>
+<ab xml:id="c020R04" type="column" n="R04">의長洗之ᄒᆞ라소곳乙ᄯᅧ그물乙입의물</ab>
+<ab xml:id="c020R05" type="column" n="R05">어양지ᄒᆞ라양지ᄒᆞ다가비아다洗之ᄒᆞ라</ab>
+<ab xml:id="c020R06" type="column" n="R06">烏矢乙졋져주려녀흐라　눈ᄭᅮ멀더아</ab>
+<ab xml:id="c020R07" type="column" n="R07">게숑나무진을눈의녀흐라　眼疾赤爛</ab>
+<ab xml:id="c020R08" type="column" n="R08">蟬蜡以係係之置于泥上洒之以塩則精氣</ab>
+<ab xml:id="c020R09" type="column" n="R09">聚合必有通明處以竹針刺之則出汁其</ab>
+<ab xml:id="c020R10" type="column" n="R10">汁入之又青魚洗水洗面　눈거먹망이나</ab>
+<pb n="021" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126800"/>
+<ab xml:id="c021R01" type="column" n="R01">빗셥이나거든大棗와白礬을흘너다혀限</ab>
+<ab xml:id="c021R02" type="column" n="R02">八日눈의녀흐라셰일힌거시지라기실거시니</ab>
+<ab xml:id="c021R03" type="column" n="R03">그리되거든桑木의든자치여나柳木의든머</ab>
+<ab xml:id="c021R04" type="column" n="R04">러지나쟝어汁녀여눈의너거을힐덥업도</ab>
+<ab xml:id="c021R05" type="column" n="R05">록ᄒᆞ라陳皮<hi rend="small">묵읏텻｜겁질</hi>煮水洗之빗막머거주려</ab>
+<ab xml:id="c021R06" type="column" n="R06">치막지아니ᄒᆞ거든지여지乙비여모아눈의녀</ab>
+<ab xml:id="c021R07" type="column" n="R07">흐라　눈의슘곳이나거든소쥼乙복가靑</ab>
+<ab xml:id="c021R08" type="column" n="R08">헌거셰싸셰물의ᄃᆡ야當處의지ᄌᆞ라</ab>
+<ab xml:id="c021R09" type="column" n="R09">눈웃시울이부리여거든슘지붓흔여든黃昏</ab>
+<ab xml:id="c021R10" type="column" n="R10">촌다기乙불ᄡᅩ야눈염을졋라</ab>
+<pb n="022" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126801"/>
+<ab xml:id="c022R01" type="column" n="R01">五口　口屬脾病生於熱火故肝熱乘脾口味酸</ab>
+<ab xml:id="c022R02" type="column" n="R02">心熱乘脾口味苦脾熱則口味甘或有脾肺熱</ab>
+<ab xml:id="c022R03" type="column" n="R03">乘脾口味辛腎熱乘脾口味鹹</ab>
+<ab xml:id="c022R04" type="column" n="R04">口의집니나거든白礬과射香乙니의<hi rend="small">ᄒᆞᆫ</hi>불지르라</ab>
+<ab xml:id="c022R05" type="column" n="R05">입이ᄡᅳ거든五味子을다려먹으라五味子을ᄉᆡᆼ으</ab>
+<ab xml:id="c022R06" type="column" n="R06">로입의무러녀으라그물을ᄉᆞᆷ게도ᄒᆞ니라</ab>
+<ab xml:id="c022R07" type="column" n="R07">입의버짐들거든覆葉을졈시버먹거량의</ab>
+<ab xml:id="c022R08" type="column" n="R08">ᄉᆞᆷ키라　화슉입ᄒᆞ다가턱이머그려지거든</ab>
+<ab xml:id="c022R09" type="column" n="R09">흰밤셩이갈늘보죵의발라뭇쳐다발ᄒᆞ여</ab>
+<ab xml:id="c022R10" type="column" n="R10">기을병에ᄒᆞᆨ니지ᄌᆞ라松葉을덥그드쇠갓구</ab>
+<pb n="023" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126802"/>
+<ab xml:id="c023R01" type="column" n="R01">담고中石의물을달와먹고그우혀<hi rend="small">쇠</hi>불</ab>
+<ab xml:id="c023R02" type="column" n="R02">붓여김어을져너불ᄯᅳ고턱을다리버혀김</ab>
+<ab xml:id="c023R03" type="column" n="R03">을ᄡᅩ여라　음식먹다가숫가락이입의붓</ab>
+<ab xml:id="c023R04" type="column" n="R04">고혈려질아니ᄒᆞ거든술뇌지을七壯만ᄯᅳ</ab>
+<ab xml:id="c023R05" type="column" n="R05">면나지나니라　傀<hi rend="small">잉시</hi>을기붓듸거든명도</ab>
+<ab xml:id="c023R06" type="column" n="R06">피놋물마라真油和塗之입술이ᄐᆞ도록헐</ab>
+<ab xml:id="c023R07" type="column" n="R07">거든형벌과먹면물진육의煎塗之ᄒᆞ라</ab>
+<ab xml:id="c023R08" type="column" n="R08">입술이즛모르거든甘草乙붓져며黃柏皮</ab>
+<ab xml:id="c023R09" type="column" n="R09">을붓져라　입의챵죵이나거든大棗와</ab>
+<ab xml:id="c023R10" type="column" n="R10">木賊<hi rend="small">속시</hi>乙存生ᄒᆞ게살와작말ᄒᆞ여人中白라<hi rend="small">오줌긋게</hi></ab>
+<pb n="024" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126803"/>
+<ab xml:id="c024R01" type="column" n="R01">白礬을ᄒᆞᆫᄃᆡ석거生清의말아불로붓치</ab>
+<ab xml:id="c024R02" type="column" n="R02">라　불ᄯᅩ믈몬져의말맛당이라ᄒᆞ여시</ab>
+<ab xml:id="c024R03" type="column" n="R03">니急擇ᄒᆞ라　입의돌음나거든百純</ab>
+<ab xml:id="c024R04" type="column" n="R04">흰거슬소라바니김오졍히싯쳐버려취여</ab>
+<ab xml:id="c024R05" type="column" n="R05">니리즙을마으라진육을ᄒᆞᆫᄃᆡ먹으라</ab>
+<ab xml:id="c024R06" type="column" n="R06">입의버암이들거든尼리乙불노ᄡᅳ라너러</ab>
+<ab xml:id="c024R07" type="column" n="R07">을녀코로쇼나즙비나우라</ab>
+<ab xml:id="c024R08" type="column" n="R08">六舌　舌屬心肺腎脾經病生于熱</ab>
+<ab xml:id="c024R09" type="column" n="R09">重혀나거든承漿穴灸三七乙턱아레골</ab>
+<ab xml:id="c024R10" type="column" n="R10">中을ᄯᅳ며안젼라송곳고가락ᄭᅳᆺᄃᆡ마디</ab>
+<pb n="025" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126804"/>
+<ab xml:id="c025R01" type="column" n="R01">부편금머리乙針주어피ᄂᆡ라소금부左右</ab>
+<ab xml:id="c025R02" type="column" n="R02">로針주라　舌根이ᄭᅡ다거든承漿穴과목</ab>
+<ab xml:id="c025R03" type="column" n="R03">오지ᄲᅧ안편當中ᄒᆞ여한혈과냥편귀밋ᄲᅧ</ab>
+<ab xml:id="c025R04" type="column" n="R04">ᄭᅳᆺᄲᅧᄭᅳ치左右각三處合ᄒᆞ여六穴乙모도針주</ab>
+<ab xml:id="c025R05" type="column" n="R05">어피ᄂᆡ라　혀가졸연히셰여말못ᄒᆞ거든묵은음</ab>
+<ab xml:id="c025R06" type="column" n="R06">슴과부츠간쟝다승와ᄒᆞᆫᄃᆡ和ᄒᆞ여막ᄌᆞᄒᆞ여蘇</ab>
+<ab xml:id="c025R07" type="column" n="R07">百草霜乙醋의ᄒᆞ라ᄒᆞ느라의좀ᄭᅥ말ᄉᆞ라皮麻</ab>
+<ab xml:id="c025R08" type="column" n="R08">子기름을숨머ᄉᆞᆷ의물乙졍근더ᄡᅩ고그미乙혀의</ab>
+<ab xml:id="c025R09" type="column" n="R09">셔이와혀아레왼편아욱은슘진穴이오올흔편</ab>
+<ab xml:id="c025R10" type="column" n="R10">아욱은옥액穴이니라針주라ᄡᅩ혀바당乙當中</ab>
+<pb n="026" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126805"/>
+<ab xml:id="c026R01" type="column" n="R01">ᄒᆞ여針주고침ᄭᅳᆺ에남풀을열게덧</ab>
+<ab xml:id="c026R02" type="column" n="R02">여부치고그우흘三七壯식ᄯᅳ면즉효라</ab>
+<ab xml:id="c026R03" type="column" n="R03">혀샹ᄒᆞ여졋ᄭᅳᆯ어가거든이거슨습痰</ab>
+<ab xml:id="c026R04" type="column" n="R04">이니일졍ᄌᆞ가벗갈흘샹쳐의넛코붓</ab>
+<ab xml:id="c026R05" type="column" n="R05">겹질을붓치되다문ᄃᆡ움지못지아니</ab>
+<ab xml:id="c026R06" type="column" n="R06">케ᄒᆞ라을묘일쳥슘잘니상ᄒᆞᄂᆞ니라</ab>
+<ab xml:id="c026R07" type="column" n="R07">桃仁乙불<hi rend="small">불</hi>의무더슘ᄐᆞ여입을벌니거든</ab>
+<ab xml:id="c026R08" type="column" n="R08">씹어다가그즙ᄒᆞᆫᄭᅳᆷ乙당쳐의셔이라</ab>
+<ab xml:id="c026R09" type="column" n="R09">혈남셩乙작말ᄒᆞ여초의말라발兩</ab>
+<ab xml:id="c026R10" type="column" n="R10">당의붓치라</ab>
+<pb n="027" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126806"/>
+<ab xml:id="c027R01" type="column" n="R01">七齒　齒者骨之餘上齒屬腎下齒屬胃</ab>
+<ab xml:id="c027R02" type="column" n="R02">熱則齒痛腎虛則齒搖千金云凡人</ab>
+<ab xml:id="c027R03" type="column" n="R03">患齒多由於日食夜飮之致也</ab>
+<ab xml:id="c027R04" type="column" n="R04">齒痛左齒알커든녀믄나무열ᄆᆡ乙右肘</ab>
+<ab xml:id="c027R05" type="column" n="R05">의부치고右齒付左니술이거든조리乙달</ab>
+<ab xml:id="c027R06" type="column" n="R06">려그물乙죵々무러양치ᄒᆞ라</ab>
+<ab xml:id="c027R07" type="column" n="R07">니알커든삼닙을빗겨여作丸ᄒᆞ여알ᄂᆞᆫ니</ab>
+<ab xml:id="c027R08" type="column" n="R08">의물고잠乙들라黃柏달려더온김의</ab>
+<ab xml:id="c027R09" type="column" n="R09">무러양치ᄒᆞ라ᄯᅳ리을달려물나더온</ab>
+<ab xml:id="c027R10" type="column" n="R10">초즙물려양치ᄒᆞ라</ab>
+<pb n="028" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126807"/>
+<ab xml:id="c028R01" type="column" n="R01">니아ᄃᆞ여물이붓ᄂᆞᆫ거슨風齒痛이니蒜</ab>
+<ab xml:id="c028R02" type="column" n="R02">子<hi rend="small">乙</hi>알ᄂᆞᆫ니의물고藥艾乙쥐고귀의불의</ab>
+<ab xml:id="c028R03" type="column" n="R03">부치고기ᄋᆡᆺ당겻질ᄒᆞ라曲池穴與合谷</ab>
+<ab xml:id="c028R04" type="column" n="R04">穴乙三七壯식灸ᄒᆞ고손목묵음쳐알</ab>
+<ab xml:id="c028R05" type="column" n="R05">날七壯식ᄯᅳ라　니여러들알거든거모</ab>
+<ab xml:id="c028R06" type="column" n="R06">움의붓나ᄀᆡ여ᄂᆞᆫ瘡疾齒痛이니나ᄆᆞᆯ</ab>
+<ab xml:id="c028R07" type="column" n="R07">기름회와조리乙석거달여입의물니량</ab>
+<ab xml:id="c028R08" type="column" n="R08">편팔曲池穴안편혓되셰을七壯ᄯᅳ라</ab>
+<ab xml:id="c028R09" type="column" n="R09">니아ᄃᆞ여빗치검푸르고즙경이들니거</ab>
+<ab xml:id="c028R10" type="column" n="R10">손蚤齒ᄅᆞᆯ內사긔乙알ᄂᆞᆫ니의붓치</ab>
+<pb n="029" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126808"/>
+<ab xml:id="c029R01" type="column" n="R01">라ᄯᅡᆨ둥졍을석거졋을종혀말늘맛흐라</ab>
+<ab xml:id="c029R02" type="column" n="R02">불의달와새되우을져져ᄂᆞᆫ여흘녀니</ab>
+<ab xml:id="c029R03" type="column" n="R03">의슘못세ᄒᆞ라니모음이빗치<hi rend="small">흘</hi>믈으고ᄡᅥ가</ab>
+<ab xml:id="c029R04" type="column" n="R04">ᄂᆞᆫ거슨니되좀니木賊燒存性作末ᄒᆞ고인</ab>
+<ab xml:id="c029R05" type="column" n="R05">둥덕을말니와枯白礬黑묵근소곰을ᄒᆞᆫᄃᆡ</ab>
+<ab xml:id="c029R06" type="column" n="R06">석거生清거ᄂᆞ아油紙의발나니모음의붓치라</ab>
+<ab xml:id="c029R07" type="column" n="R07">니모음이석거니절로ᄲᅡ디ᄂᆞᆫ거슨走馬疳瘡</ab>
+<ab xml:id="c029R08" type="column" n="R08">이니乾薑과大棗과木賊乙燒存性作末ᄒᆞ여일둥</ab>
+<ab xml:id="c029R09" type="column" n="R09">익과枯白礬乙묵근소곰六條乙合ᄒᆞ여生清이</ab>
+<ab xml:id="c029R10" type="column" n="R10">나真油의가ᄋᆞ라니모음의붓치라或當處을</ab>
+<pb n="030" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126809"/>
+<ab xml:id="c030R01" type="column" n="R01">針으로亂刺ᄒᆞ여피ᄂᆡ고소곰乙문지르라니거종의</ab>
+<ab xml:id="c030R02" type="column" n="R02">도효ᄒᆞ니라　니모음이종거니물의ᄭᅥ지드러가</ab>
+<ab xml:id="c030R03" type="column" n="R03">거든合谷穴乙百壯灸之　니멀거소슷쳐거슨</ab>
+<ab xml:id="c030R04" type="column" n="R04">흔치못ᄒᆞ여든腎虛症이니소곰乙ᄃᆞᆺ혀두고아</ab>
+<ab xml:id="c030R05" type="column" n="R05">쵸마다그물의양치ᄒᆞ고ᄂᆡ아다놀乙시스면효</ab>
+<ab xml:id="c030R06" type="column" n="R06">니라　니모음의피나거든地骨皮<hi rend="small">枸杞｜子根</hi>乙소곰의</ab>
+<ab xml:id="c030R07" type="column" n="R07">다려양치ᄒᆞ야含거고소금을무지으라</ab>
+<ab xml:id="c030R08" type="column" n="R08">口齒生臭ᄒᆞ고니모음스러디나무슨거乙다려입</ab>
+<ab xml:id="c030R09" type="column" n="R09">의부러슘가미앗가乙여혀安ᄒᆞ라즉효ᄒᆞ니라</ab>
+<ab xml:id="c030R10" type="column" n="R10">八鼻　鼻者肺之外候肺感風寒則鼻塞聲重感風與</ab>
+<pb n="031" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126810"/>
+<ab xml:id="c031R01" type="column" n="R01">鼻血出ᄒᆞ거든百會穴의<hi rend="small">艾</hi>乙고고구지침을소지ᄒᆞ라</ab>
+<ab xml:id="c031R02" type="column" n="R02">鼻안이허거든거슨肺火니杏仁油소곰녀쳐붓스라</ab>
+<ab xml:id="c031R03" type="column" n="R03">김괴석거든豆豉<hi rend="small">쟝의아치｜집이라</hi>乙含와真油의ᄆᆞ라바</ab>
+<ab xml:id="c031R04" type="column" n="R04">르라桑木이나곡식남이가지온豆豉乙여여ᄡᅳ라</ab>
+<ab xml:id="c031R05" type="column" n="R05">이를못얻거든돌각담乙헐면어거쉬우니라</ab>
+<ab xml:id="c031R06" type="column" n="R06">鼻막히거든風寒이니百會果顖會果上星乙七壯</ab>
+<ab xml:id="c031R07" type="column" n="R07">式灸之當汗種々ᄒᆞ라　鼻의신육나거든기머</ab>
+<ab xml:id="c031R08" type="column" n="R08">리쌀乙含와作末ᄒᆞ여지슘乙석거당쳐의부치라</ab>
+<ab xml:id="c031R09" type="column" n="R09">鼻塞의氣腎塞于鼻孔　乾干作末合之</ab>
+<ab xml:id="c031R10" type="column" n="R10">鼻의흰츔흘니며비나거든빗비도리乙含와ᄡᅥ라</ab>
+<pb n="032" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126811"/>
+<ab xml:id="c032R01" type="column" n="R01">九衄血</ab>
+<ab xml:id="c032R02" type="column" n="R02">鼻의피나긋치못ᄒᆞᄂᆞᆫ거슨뉵혈증이니百會穴의寒水</ab>
+<ab xml:id="c032R03" type="column" n="R03">乙부어귀근쳐노루ᄒᆞ라입과코흐로다나거든松烟墨</ab>
+<ab xml:id="c032R04" type="column" n="R04">乙冷水의가라먹으라물봇만<hi rend="small">손밋아레｜흘기라</hi>乙冷水의결너머</ab>
+<ab xml:id="c032R05" type="column" n="R05">그라童便의薑汁乙드려먹으라亦百艸霜乙井花水</ab>
+<ab xml:id="c032R06" type="column" n="R06">의和飮之</ab>
+<ab xml:id="c032R07" type="column" n="R07">十咽喉　咽以嚥物喉以氣咽喉二病皆屬火或因痰</ab>
+<ab xml:id="c032R08" type="column" n="R08">或因熱咽喉針刺吐之不出却之不下是爲梅核乎七情所傷</ab>
+<ab xml:id="c032R09" type="column" n="R09">목굼ᄒᆞᆯ알커든발겸의집과머리털과舍와白斑</ab>
+<ab xml:id="c032R10" type="column" n="R10">감토와ᄒᆞᆫᄃᆡ석거當處吹之生鷄卵흰ᄌᆞ의乙醋의</ab>
+<pb n="033" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126812"/>
+<ab xml:id="c033R01" type="column" n="R01">크라게ᄒᆞ二三次먹으라地龍汁乙발ᄉᆞ라외외草<hi rend="small">도라</hi>기</ab>
+<ab xml:id="c033R02" type="column" n="R02">진고바르라밀을머으라朋砂乙물라龍腦薄荷丸最</ab>
+<ab xml:id="c033R03" type="column" n="R03">吉好時四七湯正本方</ab>
+<ab xml:id="c033R04" type="column" n="R04">목구몽냥편붓근곳乙한편셰구무식針주고듸너</ab>
+<ab xml:id="c033R05" type="column" n="R05">타리알의겁질乙살와목굼게물나오효乙밤게귀<hi rend="small">절로모</hi></ab>
+<ab xml:id="c033R06" type="column" n="R06"><hi rend="small">큰목｜동아</hi>물의녀허녀긋지아니ᄒᆞ여셔清酒담나그술乙먹</ab>
+<ab xml:id="c033R07" type="column" n="R07">으라　후비의난목굼기셔흘려漸々드러가나슴이</ab>
+<ab xml:id="c033R08" type="column" n="R08">이글白礬果머악의혀를乙살른재의地龍汁果묵근</ab>
+<ab xml:id="c033R09" type="column" n="R09">소금乙合ᄒᆞ여生清의和ᄒᆞ여세손고치속에녀코더흔</ab>
+<ab xml:id="c033R10" type="column" n="R10">목오히乙호고센ᄐᆞ라그센고잡고입의녀혀삼거當</ab>
+<pb n="034" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126813"/>
+<ab xml:id="c034R01" type="column" n="R01">處의다게ᄒᆞᆫᄃᆡ너머가거든그센乙느ᄃᆡ야물고잇다가</ab>
+<ab xml:id="c034R02" type="column" n="R02">다녹아지거든고쳐ᄒᆞ고도도족ᄒᆞ라</ab>
+<ab xml:id="c034R03" type="column" n="R03">목쉰증의ᄂᆞᆫ冷水의生清면치는한石빨마시라회화</ab>
+<ab xml:id="c034R04" type="column" n="R04">여름乙복가셔네알식먹으라乾柿乙부려우려굴</ab>
+<ab xml:id="c034R05" type="column" n="R05">乙먹으라醋의미乙가라작ᄃᆡ여ᄭᅩ라肺兪穴魚魚際穴</ab>
+<ab xml:id="c034R06" type="column" n="R06">乙灸之　기츰ᄭᅳᆺ쳐목쉰증의ᄂᆞᆫ童便薑汁乙</ab>
+<ab xml:id="c034R07" type="column" n="R07">드려오려먹으라　목굼이멋으거든白沸湯의生</ab>
+<ab xml:id="c034R08" type="column" n="R08">清乙타고五味子乙밧<hi rend="small">가</hi>즙두고薑汁乙드려비저먹으라</ab>
+<ab xml:id="c034R09" type="column" n="R09">목멘증의ᄂᆞᆫ砧頭의계乙生清의丸지여生薑다린</ab>
+<ab xml:id="c034R10" type="column" n="R10">물의먹고라飲食어다이목의걸녀나려지아녀ᄒᆞ거<hi rend="small">거</hi></ab>
+<pb n="035" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126814"/>
+<ab xml:id="c035R01" type="column" n="R01">든人듬을로ᄒᆞ여옷듬乙디라목졋니려거든묵근</ab>
+<ab xml:id="c035R02" type="column" n="R02">소곰쎠ᄒᆞ라　후증가아프며멋ᄒᆞᆫ뫼이잇거든</ab>
+<ab xml:id="c035R03" type="column" n="R03">의슘乙ᄃᆞᆫ의혐乙짓고杏仁果醋命지여ᄉᆞ야쳑혈겸</ab>
+<ab xml:id="c035R04" type="column" n="R04">아리슘라릐위멋ᄒᆞ고ᄡᅥ라이혐알흔슨희인</ab>
+<ab xml:id="c035R05" type="column" n="R05">회최牛糞럼이라　咽喉之症의ᄂᆞᆫ쥐엄나무의</ab>
+<ab xml:id="c035R06" type="column" n="R06">홈乙베어二三次和水飮之</ab>
+<ab xml:id="c035R07" type="column" n="R07">十一頸項　前曰頸後曰項多因風寒濕或因挫閃而</ab>
+<ab xml:id="c035R08" type="column" n="R08">痛或痰</ab>
+<ab xml:id="c035R09" type="column" n="R09">목이숨어며알ᄂᆞᆫ거슨風火果濕痰이니거즙슘乙</ab>
+<ab xml:id="c035R10" type="column" n="R10">合ᄒᆞ잘ᄂᆡ녀혀목의둘너슘질ᄒᆞ며슘니라桃葉</ab>
+<pb n="036" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126815"/>
+<ab xml:id="c036R01" type="column" n="R01">果皮麻子ᄒᆞᆫᄃᆡ로쳡질ᄒᆞ라杏仁아아脂즙과석거</ab>
+<ab xml:id="c036R02" type="column" n="R02">의슘텹아져라더위슘질ᄒᆞ라</ab>
+<ab xml:id="c036R03" type="column" n="R03">十二育　育者天地之心肺城之郭也或因腎邪或肝火或因</ab>
+<ab xml:id="c036R04" type="column" n="R04">風冷或因痰飮或因瘀血或過食或因氣鬱閃而痛</ab>
+<ab xml:id="c036R05" type="column" n="R05">가ᄉᆞᆷ알커든塩水의真末乙푸러먹으라반</ab>
+<ab xml:id="c036R06" type="column" n="R06">熟卵一个을醋二合의드려먹으라百艸霜</ab>
+<ab xml:id="c036R07" type="column" n="R07">乙童便과真油을타고生干汁을드려먹</ab>
+<ab xml:id="c036R08" type="column" n="R08">으라生清一合干汁一合을화ᄒᆞ여먹으라</ab>
+<ab xml:id="c036R09" type="column" n="R09">葱根과生干을즛ᄧᅵ여멱骨우의슘고기</ab>
+<ab xml:id="c036R10" type="column" n="R10">잇ᄯᅡᆼ달와슘질ᄒᆞ여라더운이멍치습</ab>
+<pb n="037" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126816"/>
+<ab xml:id="c037R01" type="column" n="R01">지오<hi rend="small">로</hi>ᄒᆞ여든단듕穴乙먼져三七壯ᄯᅳ고거든이잠ᄭᅡ</ab>
+<ab xml:id="c037R02" type="column" n="R02">나려거든구미穴乙ᄯᅩ三七壯ᄯᅳ고음穴과귀종穴귀</ab>
+<ab xml:id="c037R03" type="column" n="R03">예穴乙各々三七壯ᄯᅳ라豆粥乙艾灸ᄒᆞ고每朝空心</ab>
+<ab xml:id="c037R04" type="column" n="R04">服못먹거든食ᄒᆞ飮ᄒᆞ　가슴이답ᄒᆞ여飮食못</ab>
+<ab xml:id="c037R05" type="column" n="R05">먹<hi rend="small">ᄂᆞᆫ</hi>거슨火이니童便乙데위강즙乙드려一日一時或</ab>
+<ab xml:id="c037R06" type="column" n="R06">數月을長服ᄒᆞ라　가슴속이열ᄒᆞ여담ᄭᅳᆯ</ab>
+<ab xml:id="c037R07" type="column" n="R07">고오슬기운이잇ᄂᆞᆫ거슨痰火니童便의鷄卵黃子</ab>
+<ab xml:id="c037R08" type="column" n="R08">의드러먹으라입의올니다고ᄂᆞᆫ거슨진심痛이니</ab>
+<ab xml:id="c037R09" type="column" n="R09">죽ᄂᆞᆫ病이라急히찰거졈米乙粥乙行여먹으라胡<hi rend="small">椒</hi></ab>
+<ab xml:id="c037R10" type="column" n="R10">와川椒와荊芥穗와세가지乙한ᄃᆡ다려먹거도或生ᄒᆞ</ab>
+<pb n="038" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126817"/>
+<ab xml:id="c038R01" type="column" n="R01">ᄂᆞ니라　이약은急복통과막난의도효ᄒᆞ다</ab>
+<ab xml:id="c038R02" type="column" n="R02">十三脇　脇屬肝膽經其痛或因怒火或因謀慮或因</ab>
+<ab xml:id="c038R03" type="column" n="R03">風寒或因風痰或因瘀血而作</ab>
+<ab xml:id="c038R04" type="column" n="R04">녑히맛프이거든묵지을넉져여醋의마라當處의부</ab>
+<ab xml:id="c038R05" type="column" n="R05">치고거와슘슘질ᄒᆞ라燒酒의白斑乙녀혀시러부</ab>
+<ab xml:id="c038R06" type="column" n="R06">여취ᄒᆞ도록먹으라右左녑히다아프거든肝火니童</ab>
+<ab xml:id="c038R07" type="column" n="R07">便生清眞辛式ᄒᆞ여데위먹으라　녑히결니거든</ab>
+<ab xml:id="c038R08" type="column" n="R08">燒酒의芥子乙보와타먹으라</ab>
+<ab xml:id="c038R09" type="column" n="R09">十四腹　腹者水穀之府或因飮食或因風寒暑濕</ab>
+<ab xml:id="c038R10" type="column" n="R10">痰火而痛</ab>
+<pb n="039" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126818"/>
+<ab xml:id="c039R01" type="column" n="R01">복듕이飽滿ᄒᆞ여든번누<hi rend="small">도야지졋｜장이라</hi>乙ᄃᆞ려먹으</ab>
+<ab xml:id="c039R02" type="column" n="R02">라蘇葉과生薑乙ᄃᆞ려먹으라胡椒乙먹으라小</ab>
+<ab xml:id="c039R03" type="column" n="R03">腹탁ᄒᆞ고든々ᄒᆞ여大小便이順티못ᄒᆞ거든三里</ab>
+<ab xml:id="c039R04" type="column" n="R04">穴과內庭穴乙七壯式灸之葱根乙즛ᄧᅵ여ᄇᆡ급의부</ab>
+<ab xml:id="c039R05" type="column" n="R05">치고슘질ᄒᆞ라</ab>
+<ab xml:id="c039R06" type="column" n="R06">ᄇᆡ속이탁ᄒᆞ고들잇결며살흘셔或샹긔ᄒᆞ</ab>
+<ab xml:id="c039R07" type="column" n="R07">며飮食못ᄒᆞ거든거슨火이니童便을데위生</ab>
+<ab xml:id="c039R08" type="column" n="R08">薑汁乙드려어든食前의먹기乙오ᄅᆡᄒᆞ되</ab>
+<ab xml:id="c039R09" type="column" n="R09">重ᄒᆞ면青皮乙먹으라</ab>
+<ab xml:id="c039R10" type="column" n="R10">腹痛의松葉果나모심기根과生薑과胡椒</ab>
+<pb n="040" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126819"/>
+<ab xml:id="c040R01" type="column" n="R01">乙ᄃᆞ려먹으라</ab>
+<ab xml:id="c040R02" type="column" n="R02">冷腹痛의生白沸湯의胡椒乙和ᄒᆞ여四五</ab>
+<ab xml:id="c040R03" type="column" n="R03">次먹으라江나모골개根乙달인물의</ab>
+<ab xml:id="c040R04" type="column" n="R04">青헌어믈불의즛여소곰을타쳐ᄭᅳᆯ</ab>
+<ab xml:id="c040R05" type="column" n="R05">은물ᄒᆞᆫ입이턱온후의作末ᄒᆞ여和食ᄒᆞ라</ab>
+<ab xml:id="c040R06" type="column" n="R06">ᄇᆡ속거졍의드여알거든白馬溺乙데위薑</ab>
+<ab xml:id="c040R07" type="column" n="R07">汁드려一月乙먹으라자라등질乙存性ᄒᆞ게</ab>
+<ab xml:id="c040R08" type="column" n="R08">燒소酒의먹으라黃狗一首乙장약臼의</ab>
+<ab xml:id="c040R09" type="column" n="R09">녀코다근空缸乙거오려바로와虛缸흔물</ab>
+<ab xml:id="c040R10" type="column" n="R10">의붓그우의불을피워그기더부아기름</ab>
+<pb n="041" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126820"/>
+<ab xml:id="c041R01" type="column" n="R01">이空缸의아나리거든그기름乙먹으라그리ᄒᆞ면나</ab>
+<ab xml:id="c041R02" type="column" n="R02">부리라모ᄅᆞᆯ너여ᄂᆞ니라　蛔虫　머이ᄇᆡ알커</ab>
+<ab xml:id="c041R03" type="column" n="R03">든桑木ᄎᆞᆷ버슷슬含와真油와타아먹으라山</ab>
+<ab xml:id="c041R04" type="column" n="R04">菊花根乙다려먹으라櫻桃木根이나외이<hi rend="small">말올</hi>根</ab>
+<ab xml:id="c041R05" type="column" n="R05">이나ᄃᆞ려먹으라　豆豉<hi rend="small">쟝의아｜치집</hi>乙含와酒의먹으라</ab>
+<ab xml:id="c041R06" type="column" n="R06">논밧졍乙溫水의타早朝의먹으라　홍역ᄯᅩᆼ이</ab>
+<ab xml:id="c041R07" type="column" n="R07">셩ᄒᆞ거든미숫乙반어먹으라松寄生<hi rend="small">소나무겨｜으사리</hi>乙다</ab>
+<ab xml:id="c041R08" type="column" n="R08">려먹고<hi rend="small">고</hi>作末ᄒᆞ여酒의타먹으라</ab>
+<ab xml:id="c041R09" type="column" n="R09">十五霍亂</ab>
+<ab xml:id="c041R10" type="column" n="R10">霍亂ᄇᆡ알커든니쌀ᄯᅳ물의소곰드<hi rend="small">려</hi>려먹으</ab>
+<pb n="042" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126821"/>
+<ab xml:id="c042R01" type="column" n="R01">라冷水乙百會穴의부어등골스로ᄂᆞ리라尺澤</ab>
+<ab xml:id="c042R02" type="column" n="R02">이나關衡이나針주어피ᄂᆡ라　기와셤乙발과</ab>
+<ab xml:id="c042R03" type="column" n="R03">발바당乙지ᄌᆞ라男<hi rend="small">左</hi>女右로팔웃ᄃᆡ乙잘나러</ab>
+<ab xml:id="c042R04" type="column" n="R04">야血氣乙通ᄒᆡ통쳐붓ᄒᆞ게ᄒᆞ고生薑汁乙</ab>
+<ab xml:id="c042R05" type="column" n="R05">먹으라真油乙먹으라吐ᄒᆞ여그치거든伏龍肝</ab>
+<ab xml:id="c042R06" type="column" n="R06"><hi rend="small">솟밋바로아궁｜바당흙기라</hi>乙물의걸너소곰타먹으라　목乙</ab>
+<ab xml:id="c042R07" type="column" n="R07">말나물乙쳥거든蜜水나즙슐석거너먹으</ab>
+<ab xml:id="c042R08" type="column" n="R08">라溫水乙먹고즉죽ᄂᆞ니라묵ᄃᆡ로煩熱ᄒᆞ여</ab>
+<ab xml:id="c042R09" type="column" n="R09">ᄒᆞ거든셰복피乙다려먹으라吐ᄒᆞ기乙긋치지아</ab>
+<ab xml:id="c042R10" type="column" n="R10">니ᄒᆞ거든生干乙두톨에갈나살은등의소곰</ab>
+<pb n="043" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126822"/>
+<ab xml:id="c043R01" type="column" n="R01">乙녀혀白紙로여러겹乙싸고삼스로동여물의</ab>
+<ab xml:id="c043R02" type="column" n="R02">젓쳐火의무더구어든씹져먹으라　血乙吐ᄒᆞ거</ab>
+<ab xml:id="c043R03" type="column" n="R03">든부치집<hi rend="small">汁</hi>乙百艸霜드려먹으라葛根이나츩닙</ab>
+<ab xml:id="c043R04" type="column" n="R04">닙히나달여먹으라童便의生干乙ᄭᅳ려먹으라힘줄</ab>
+<ab xml:id="c043R05" type="column" n="R05">이허오며ᄇᆡ알ᄭᅳ라슘이ᄂᆞᆫ거슨일근霍亂이니냥녁</ab>
+<ab xml:id="c043R06" type="column" n="R06">乙잡아다리야움쳐지ᄌᆞ아니게ᄒᆞ고即時童便</ab>
+<ab xml:id="c043R07" type="column" n="R07">의소곰녀혀ᄌᆞ조씹여먹으라이욱ᄒᆞ여목이말</ab>
+<ab xml:id="c043R08" type="column" n="R08">나水乙ᄒᆞ거<hi rend="small">시</hi>니水乙주지말라물乙먹기면死</ab>
+<ab xml:id="c043R09" type="column" n="R09">ᄒᆞᄂᆞ니라女人은졋을다려여움쳐지ᄌᆞ아니게ᄒᆞ</ab>
+<ab xml:id="c043R10" type="column" n="R10">라ᄇᆡ급의소곰슴고牛角乙노數이ᄯᅳ라或다리</ab>
+<pb n="044" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126823"/>
+<ab xml:id="c044R01" type="column" n="R01">힘줄리다리거든맛편침슘이여복숭치밋</ab>
+<ab xml:id="c044R02" type="column" n="R02">날七壯ᄯᅳ라　더위막혀곽난ᄒᆞ라무ᄉᆞᆷ이</ab>
+<ab xml:id="c044R03" type="column" n="R03">ᄭᅳ치여죽게되거든熊膽을무의가라한모</ab>
+<ab xml:id="c044R04" type="column" n="R04">금먹으라　吐瀉의ᄂᆞᆫ童便의薑汁和飮</ab>
+<ab xml:id="c044R05" type="column" n="R05">暑霍의ᄂᆞᆫ밤게삼이당경ᄀᆞ셔님흘셔어말</ab>
+<ab xml:id="c044R06" type="column" n="R06">의걸너먹으라</ab>
+<ab xml:id="c044R07" type="column" n="R07">十六手臂　其痛或因濕痰或因痰飮或因風</ab>
+<ab xml:id="c044R08" type="column" n="R08">寒或濕滯經絡而痛手屈不伸病在筋手伸不屈病在骨</ab>
+<ab xml:id="c044R09" type="column" n="R09">手의담이드러알커든쟝이<hi rend="small">초두｜ᄡᅳ리</hi>달인물의白班과</ab>
+<ab xml:id="c044R10" type="column" n="R10">덥조乙녀혀곳쳐달여덥게ᄒᆞ여當処의발르라</ab>
+<pb n="045" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126824"/>
+<ab xml:id="c045R01" type="column" n="R01">목과　손갈악이샹ᄒᆞ여오리ᄡᅳ지못ᄒᆞ거든當</ab>
+<ab xml:id="c045R02" type="column" n="R02">處乙針주고白班湯김乙ᄡᅩ이라　手足痺의月</ab>
+<ab xml:id="c045R03" type="column" n="R03">經水乙長服ᄒᆞ라　손가락乙쥐고펴지못ᄒᆞ거</ab>
+<ab xml:id="c045R04" type="column" n="R04">든內關穴乙三七壯灸之　억개의팔을알커</ab>
+<ab xml:id="c045R05" type="column" n="R05">든消痰으로治로ᄒᆞ여生桑木乙물의튀클여</ab>
+<ab xml:id="c045R06" type="column" n="R06">웃쳐물乙흘녀먹기고닷분석ᄡᅳᆯ라노라케</ab>
+<ab xml:id="c045R07" type="column" n="R07">무가한되의밀一合복가녀ᄡᅩ물한말부어그미</ab>
+<ab xml:id="c045R08" type="column" n="R08">이으로기ᄭᅥᆫ한ᄒᆞ여든려두고一日五六次먹기一月ᄒᆞ라</ab>
+<ab xml:id="c045R09" type="column" n="R09">억게알흐며팔이느최던거슨濕痰이니덜난셤슈</ab>
+<ab xml:id="c045R10" type="column" n="R10">리乙스쳐鷄汁의ᄆᆞ라ᄐᆡ이리라　염미어리면乙</ab>
+<pb n="046" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126825"/>
+<ab xml:id="c046R01" type="column" n="R01">알거든억게아리편<hi rend="small">침</hi>주고쉬고ᄲᅧ밋흐로침이건너가게주라</ab>
+<ab xml:id="c046R02" type="column" n="R02">十七腰背　腰者腎之府或因腎虛或因濕熱或因風寒或因</ab>
+<ab xml:id="c046R03" type="column" n="R03">風痰或因瘀血或因挫閃或因打撲血凝或痰延而病發</ab>
+<ab xml:id="c046R04" type="column" n="R04">背者肺之府或因寒痰或因肺邪而病生</ab>
+<ab xml:id="c046R05" type="column" n="R05">腰알거든委中과곤슉乙針주고곡쥬左穴乙各々七三壯</ab>
+<ab xml:id="c046R06" type="column" n="R06">ᄯᅳ라슘見을大棗ᄡᅵ맛무식민마라귀穴乙一時의불乙</ab>
+<ab xml:id="c046R07" type="column" n="R07">아뢰아노흐라　허리그릇ᄒᆞ여알거<hi rend="small">든</hi>그거슨挫閃腰</ab>
+<ab xml:id="c046R08" type="column" n="R08">痛이오마ᄌᆞ상ᄒᆞ여알ᄂᆞᆫ거슨瘀血腰痛이니當処</ab>
+<ab xml:id="c046R09" type="column" n="R09">乙針주고단지셥乙부취며黃土와石灰乙醋의쥬</ab>
+<ab xml:id="c046R10" type="column" n="R10">여당쳐의붓치고기와셤셤乙ᄒᆞ라</ab>
+<pb n="047" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126826"/>
+<ab xml:id="c047R01" type="column" n="R01">허리샹ᄒᆞ얄커든腎虛腰痛이니굴회과</ab>
+<ab xml:id="c047R02" type="column" n="R02">鼠目太乙ᄒᆞᆫ석거명물의삶아太이며즙졍곳</ab>
+<ab xml:id="c047R03" type="column" n="R03">ᄒᆞ고드거든질엉쳐날마다먹으라굴과셤</ab>
+<ab xml:id="c047R04" type="column" n="R04">乙녀알쉬먹으라腰와腹의셔로오르나려</ab>
+<ab xml:id="c047R05" type="column" n="R05">알ᄂᆞᆫ거슨濕熱腰痛이니三黃환되을一日</ab>
+<ab xml:id="c047R06" type="column" n="R06">의三十丸式미음의服ᄒᆞ라이三丸질ᄂᆞᆫ酒온슉</ab>
+<ab xml:id="c047R07" type="column" n="R07">芹根乙쌀ᄯᅳ물의七次젹셔말니오고黃</ab>
+<ab xml:id="c047R08" type="column" n="R08">栢皮乙清酒七次젹셔말니와다作末ᄒᆞ여生</ab>
+<ab xml:id="c047R09" type="column" n="R09">清의팟살마ᄒᆞᆫ丸지은거시라두가지를二匙</ab>
+<ab xml:id="c047R10" type="column" n="R10">式酒의타먹으라　風寒腰痛은슘싯잘</ab>
+<pb n="048" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126827"/>
+<ab xml:id="c048R01" type="column" n="R01">못ᄒᆞ거든藥艾ᄯᅳ여當處의다힐니와방셤</ab>
+<ab xml:id="c048R02" type="column" n="R02">ᄒᆞ라腰痛의黃狗肉乙長服ᄒᆞ라生栗空心服허</ab>
+<ab xml:id="c048R03" type="column" n="R03">릐를못펴ᄂᆞᆫ듯샹ᄂᆞᆫ거슨痰延腰痛이니川椒슘질</ab>
+<ab xml:id="c048R04" type="column" n="R04">ᄒᆞ라　腰痛이후後브터밤으로중ᄒᆞ거든內</ab>
+<ab xml:id="c048R05" type="column" n="R05">傷ᄒᆞ의穴乙治ᄒᆞᆯ거시니木米燒酒乙취<hi rend="small">토</hi>도록</ab>
+<ab xml:id="c048R06" type="column" n="R06">먹으라伏龍肝乙醋의ᄆᆞ아當処의붓치라</ab>
+<ab xml:id="c048R07" type="column" n="R07">외腰의ᄂᆞᆫ牛禾柏五豆太乙膾로먹으라</ab>
+<ab xml:id="c048R08" type="column" n="R08">背病　등이ᄉᆞᆯ어ᄂᆞᆫ것과곳々이게ᄂᆞ듯알ᄂᆞᆫ거슨</ab>
+<ab xml:id="c048R09" type="column" n="R09">瘀血이니그활혈ᄯᅡ肺骨穴乙ᄯᅳ라가죽으를닙</ab>
+<ab xml:id="c048R10" type="column" n="R10">으라　등이ᄎᆞ고ᄲᅧ시며ᄂᆞᆫ거슨濕痰이니兩足</ab>
+<pb n="049" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126828"/>
+<ab xml:id="c049R01" type="column" n="R01">바당에괴유乙ᄒᆞ라거며다그불의ᄡᅩ이기을</ab>
+<ab xml:id="c049R02" type="column" n="R02">지리히ᄒᆞ라ᄡᅥ닌가지겹질乙醋의담가</ab>
+<ab xml:id="c049R03" type="column" n="R03">다가당쳐의부치라</ab>
+<ab xml:id="c049R04" type="column" n="R04">十八脚足　或因寒濕或因痰飮或因濕熱下流而痛</ab>
+<ab xml:id="c049R05" type="column" n="R05">발목이나무릅이나遍骨ᄒᆞ여든다리에져ᄉᆞ의드</ab>
+<ab xml:id="c049R06" type="column" n="R06">ᄃᆡ고<hi rend="small">고</hi>柳皮로ᄡᅳ메라븟은거시쉬어낫지아니ᄒᆞ거든</ab>
+<ab xml:id="c049R07" type="column" n="R07">生地黃乙즛ᄧᅵ여醋의ᄆᆞ라부치라샹ᄒᆞᆫᄃᆡ도라</ab>
+<ab xml:id="c049R08" type="column" n="R08">다리알거든묵근멋셤乙含와酒의ᄆᆞ라ᄡᅥ라</ab>
+<ab xml:id="c049R09" type="column" n="R09">邊骨ᄒᆞ여든곳이시며알거든신곳乙針주고白</ab>
+<ab xml:id="c049R10" type="column" n="R10">班湯김乙ᄡᅩ이라　발의딘거박히거든鮒魚셔</ab>
+<pb n="050" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126829"/>
+<ab xml:id="c050R01" type="column" n="R01">혀乙ᄡᅳ며비부도닉은太棗ᄡᅵ乙비고ᄡᅳ며라石灰</ab>
+<ab xml:id="c050R02" type="column" n="R02">물의돗닙ᄡᅵ乙그灰의ᄡᅩ다가붓거든그ᄡᅵ乙ᄯᅵ를</ab>
+<ab xml:id="c050R03" type="column" n="R03">當處의ᄃᆡ여라○다리무겁고힘이젹거든</ab>
+<ab xml:id="c050R04" type="column" n="R04">何首烏乙作末ᄒᆞ여두술구<hi rend="small">박</hi>석술의타먹으</ab>
+<ab xml:id="c050R05" type="column" n="R05">라먹기을二斤만ᄒᆞ라　무릅알ᄂᆞᆫ<hi rend="small">거슨</hi>濕痰이</ab>
+<ab xml:id="c050R06" type="column" n="R06">니괴독乙針주라○학슬風의委中乙날마</ab>
+<ab xml:id="c050R07" type="column" n="R07">다針주며두한穴<hi rend="small">과</hi>金吾지혈乙無數ᄯᅳ라</ab>
+<ab xml:id="c050R08" type="column" n="R08">十九大小便</ab>
+<ab xml:id="c050R09" type="column" n="R09">大便이구ᄃᆡ順티못ᄒᆞ거든우어<hi rend="small">ᄡᅵ라</hi>仁<hi rend="small">이슬이ᄡᅵ</hi>乙다</ab>
+<ab xml:id="c050R10" type="column" n="R10">려먹으라목이<hi rend="small">粥</hi>卒乙ᄭᅳ려먹으라</ab>
+<pb n="051" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126830"/>
+<ab xml:id="c051R01" type="column" n="R01">大便이不通ᄒᆞ거든간쟝이나멋치불어녀흐라</ab>
+<ab xml:id="c051R02" type="column" n="R02">도라지乙ᄉᆡᆼ가여즙乙발나밋ᄒᆡ곳치나ᄡᅩ고굴乙</ab>
+<ab xml:id="c051R03" type="column" n="R03">ᄃᆡ와곳그릇시담고그물의드러안자시면이윽고</ab>
+<ab xml:id="c051R04" type="column" n="R04">뒤乙보리라차조기ᄡᅵ와唐ᄡᅵ乙즛ᄧᅵ여걸너닙</ab>
+<ab xml:id="c051R05" type="column" n="R05">給심미혀粥ᄡᅮ어먹으라○大小便이피셕거나</ab>
+<ab xml:id="c051R06" type="column" n="R06">거든地楡乙<hi rend="small">외비나ᄂᆞᆫ｜풀根이라</hi>다려먹으라○小便이붓거든</ab>
+<ab xml:id="c051R07" type="column" n="R07">葱白乙즛ᄧᅵ여ᄇᆡ곱의붓쳐아리밋지붓치고기왓</ab>
+<ab xml:id="c051R08" type="column" n="R08">담슘乙ᄒᆞ라○脫肛의화화겹질乙水煎ᄒᆞ야</ab>
+<ab xml:id="c051R09" type="column" n="R09">瓶의녀혀瓶口乙肛門의ᄃᆡ이고使溫氣入之○小兒夫</ab>
+<ab xml:id="c051R10" type="column" n="R10">妻相抱之抱外裹以水漬之置于煖座上以肛門熨之</ab>
+<pb n="052" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126831"/>
+<ab xml:id="c052R01" type="column" n="R01">小便不通ᄒᆞ亂髮乙漬水付於囊ᄡᅵ덥ᄒᆞ고슘질</ab>
+<ab xml:id="c052R02" type="column" n="R02">ᄒᆞ라</ab>
+<ab xml:id="c052R03" type="column" n="R03">二十淋疾　淋疾有五種濃血淋骨淋石淋沙其病</ab>
+<ab xml:id="c052R04" type="column" n="R04">多因熱結或酒色又曰積痰在肺則小便淋閉</ab>
+<ab xml:id="c052R05" type="column" n="R05">淋疾의ᄂᆞᆫ木通果甘草와燈心과梔子와地膚子와</ab>
+<ab xml:id="c052R06" type="column" n="R06">치션ᄎᆞ의효당그이와모든라이八條乙各ᄒᆞᆫ동식물</ab>
+<ab xml:id="c052R07" type="column" n="R07">한되의반되ᄃᆡ게다려아ᄎᆞᆷ마다먹기을十五貼乙ᄒᆞ</ab>
+<ab xml:id="c052R08" type="column" n="R08">라이약일은八物湯이라八物乙아못조엇지못ᄒᆞ거</ab>
+<ab xml:id="c052R09" type="column" n="R09">든안ᄂᆞᆫᄃᆡ로ᄃᆞ려먹으라스무유乙清蜜발나구</ab>
+<ab xml:id="c052R10" type="column" n="R10">어먹으라葱根乙다려먹으라○猪肉살<hi rend="small">만</hi>을</ab>
+<pb n="053" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126832"/>
+<ab xml:id="c053R01" type="column" n="R01">의다듸고슘ᄃᆡ쌀ᄯᅳᆫ물의타묵라</ab>
+<ab xml:id="c053R02" type="column" n="R02">二十一痢疾　痢疾多因食滯或因風寒暑濕或因</ab>
+<ab xml:id="c053R03" type="column" n="R03">火而作痛一陣瀉一陣者火泄也暴瀉如水者暑</ab>
+<ab xml:id="c053R04" type="column" n="R04">泄也痛瀉不止者寒泄也瀉水多而腹鳴不痛</ab>
+<ab xml:id="c053R05" type="column" n="R05">者濕泄也赤白痢晝夜不度者風邪熱毒也</ab>
+<ab xml:id="c053R06" type="column" n="R06">便色白寒也赤黃赤黑熱脫肛者氣虛也</ab>
+<ab xml:id="c053R07" type="column" n="R07">痢疾始初의슈々리겹질미렁乙올녀든갑거저</ab>
+<ab xml:id="c053R08" type="column" n="R08">리乙물의含나마시게ᄒᆞ라○痢疾重痛ᄒᆞ</ab>
+<ab xml:id="c053R09" type="column" n="R09">거든藥艾乙진히다려一椀乙通飲ᄒᆞ라ᄇᆡ곱의소</ab>
+<ab xml:id="c053R10" type="column" n="R10">곰슘고牛角슘四百壯ᄯᅳ라田螺<hi rend="small">우롱｜이라</hi>膾乙먹으라</ab>
+<pb n="054" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126833"/>
+<ab xml:id="c054R01" type="column" n="R01">赤痢피거든니슉과<hi rend="small">외나ᄂᆞᆫ｜풀셩이</hi>生干乙다려먹으라</ab>
+<ab xml:id="c054R02" type="column" n="R02">감긔거든도토리을우려生清의말아슘곳</ab>
+<ab xml:id="c054R03" type="column" n="R03">노푸먹으라ᄇᆡ곱의소곰슘고牛角슘질ᄒᆞ라</ab>
+<ab xml:id="c054R04" type="column" n="R04">밋과ᄇᆡ곱아린乙艾슘으로ᄯᅳ라○밋나ᄂᆞᆫ증</ab>
+<ab xml:id="c054R05" type="column" n="R05">의ᄂᆞᆫ五倍子<hi rend="small">븕나무｜여름</hi>乙作末ᄒᆞ여酒의타먹으라</ab>
+<ab xml:id="c054R06" type="column" n="R06">회화나무겁질乙물의ᄃᆞ려瓶의녀코그김乙</ab>
+<ab xml:id="c054R07" type="column" n="R07">當處의ᄡᅩ이라○生干汁乙生清의和ᄒᆞ여</ab>
+<ab xml:id="c054R08" type="column" n="R08">먹으라회花實乙作末ᄒᆞ여粥물의타먹으라</ab>
+<ab xml:id="c054R09" type="column" n="R09">말어폐乙불의含와真油의ᄆᆞ라먹으라</ab>
+<ab xml:id="c054R10" type="column" n="R10">지라머<hi rend="small">러</hi>리乙含와真油의ᄆᆞ라먹으라쳔나마乙구</ab>
+<pb n="055" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126834"/>
+<ab xml:id="c055R01" type="column" n="R01">어지라<hi rend="small">千里馬는路｜上의棄ᄒᆞᆫ鞋</hi>붓곰닙의真油<hi rend="small">末</hi>乙석거밥먹기</ab>
+<ab xml:id="c055R02" type="column" n="R02">아ᄅᆡ모김의술로굿먹으라○百會穴乙五十</ab>
+<ab xml:id="c055R03" type="column" n="R03">壯ᄯᅳ라물감가지ᄡᅳ슬粥의和ᄒᆞ여飮之葉</ab>
+<ab xml:id="c055R04" type="column" n="R04">則煎水而作粥飮之</ab>
+<ab xml:id="c055R05" type="column" n="R05">小兒痢疾의ᄂᆞᆫ먹즙가온ᄃᆡ白班末乙녀코冷水乙</ab>
+<ab xml:id="c055R06" type="column" n="R06">졋치고ᄡᅳ며좌ᄇᆡ곱의牛角슘을ᄒᆞ라</ab>
+<ab xml:id="c055R07" type="column" n="R07">二十二痔疾　痔疾有九種牡痔牝痔脉痔腸</ab>
+<ab xml:id="c055R08" type="column" n="R08">痔酒痔血痔瘻痔飜花痔飜花痔即脫肛</ab>
+<ab xml:id="c055R09" type="column" n="R09">之謂也其病或因飮之不節或因居處不慎或</ab>
+<ab xml:id="c055R10" type="column" n="R10">因酒色過度或因濕而成</ab>
+<pb n="056" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126835"/>
+<ab xml:id="c056R01" type="column" n="R01">痔疾의ᄂᆞᆫ真油과五后<hi rend="small">너삼나무｜ᄲᅮ리라</hi>과회花여름과白楊</ab>
+<ab xml:id="c056R02" type="column" n="R02">皮과<hi rend="small">사ᄂᆞᆫ나무｜겁질</hi>合ᄒᆞ여소곰석거다려그물의담으라무</ab>
+<ab xml:id="c056R03" type="column" n="R03">슈와<hi rend="small">或云豆｜母草</hi>藥艾乙含마김乙ᄡᅩ이라불의살와니른</ab>
+<ab xml:id="c056R04" type="column" n="R04">ᄡᅩ이게ᄒᆞ라○진이乙잡아단지의넛코真油乙부</ab>
+<ab xml:id="c056R05" type="column" n="R05">어반々封ᄒᆞ여ᄇᆡ암이나비암당이나잡아ᄡᅳ라하고그</ab>
+<ab xml:id="c056R06" type="column" n="R06">가온ᄃᆡ살모여그니乙ᄡᅩ이라회花木乙含와作末ᄒᆞ</ab>
+<ab xml:id="c056R07" type="column" n="R07">여真油바른바으라○밋나ᄂᆞᆫ痔疾의ᄂᆞᆫ五倍子</ab>
+<ab xml:id="c056R08" type="column" n="R08">과白班다린물로싯고곳향乙<hi rend="small">잘되｜侯</hi>猪油의ᄆᆞ라바</ab>
+<ab xml:id="c056R09" type="column" n="R09">르라자리머이乙含와真油의ᄆᆞ라바ᄉᆞ라</ab>
+<ab xml:id="c056R10" type="column" n="R10">피나ᄂᆞᆫ痔疾의ᄂᆞᆫ肥牝鷄乙자바삶흐록먹고含간</ab>
+<pb n="057" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126836"/>
+<ab xml:id="c057R01" type="column" n="R01">어물니부든봉숨아슘츰의ᄆᆞ라붓치라螳琅乙즛</ab>
+<ab xml:id="c057R02" type="column" n="R02">ᄧᅵ여붓치라아모티질이라회花實乙長服ᄒᆞ면</ab>
+<ab xml:id="c057R03" type="column" n="R03">효염이잇ᄂᆞ니라</ab>
+<ab xml:id="c057R04" type="column" n="R04">二十三疝症　疝症有七種腎中寒濕挾痰水症橫</ab>
+<ab xml:id="c057R05" type="column" n="R05">骨兩傍成塊痛名曰血疝狀如仰瓦卧則入腹痛</ab>
+<ab xml:id="c057R06" type="column" n="R06">者名曰小腸氣陰垂浮濃者名曰頹疝陰囊縮</ab>
+<ab xml:id="c057R07" type="column" n="R07">火冷則痛者名曰膀胱氣又曰編疝症屬腎經</ab>
+<ab xml:id="c057R08" type="column" n="R08">寒熱相倂或因寒濕痰或因暑入膀胱而痛</ab>
+<ab xml:id="c057R09" type="column" n="R09">疝症거슨이오거든獨陰果太衝과太谿穴果ᄭᅮ</ab>
+<ab xml:id="c057R10" type="column" n="R10">각穴乙ᄯᅳ라ᄇᆡ곱의소곰슘고牛角슘질ᄒᆞ라</ab>
+<pb n="058" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126837"/>
+<ab xml:id="c058R01" type="column" n="R01">狐疝ᄂᆞᆫ가왓담갓ᄐᆞᆫ거시니卧則비로들고立則나오ᄂᆞᆫ거</ab>
+<ab xml:id="c058R02" type="column" n="R02">시니불ᄡᅳ기곰ᄡᅳᆷ만큼슘가온ᄃᆡ니냥편乙갈나누</ab>
+<ab xml:id="c058R03" type="column" n="R03">치식세거리乙各々三七壯식ᄯᅳ라</ab>
+<ab xml:id="c058R04" type="column" n="R04">頹疝되ᄉᆞᆫ은陰中이부어몸거든거시니묵근좃갈</ab>
+<ab xml:id="c058R05" type="column" n="R05">날醋의가아ᄡᅳ시라伏龍肝乙雞卵白子의ᄀᆡ아</ab>
+<ab xml:id="c058R06" type="column" n="R06">ᄡᅳ시라螳蜋乙즛이여真油의석거ᄡᅳ시라옷</ab>
+<ab xml:id="c058R07" type="column" n="R07">막지乙酒의타먹으라살증거을어져여말거슨</ab>
+<ab xml:id="c058R08" type="column" n="R08">冷ᄒᆞᆫ긔운이올나熱氣乙보다가슴슘지온드<hi rend="small">녀</hi>여</ab>
+<ab xml:id="c058R09" type="column" n="R09">알ᄂᆞᆫ거시니獨陰穴果太衝穴乙三七壯식ᄯᅳ고</ab>
+<ab xml:id="c058R10" type="column" n="R10">귤乙나리게ᄒᆞ라더듸乙作末ᄒᆞ여溫水의타</ab>
+<pb n="059" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126838"/>
+<ab xml:id="c059R01" type="column" n="R01">먹으라ᄯᅳᆫ며도먹으라</ab>
+<ab xml:id="c059R02" type="column" n="R02">陰卵陰中이즉며커붓거든못혀乙作末</ab>
+<ab xml:id="c059R03" type="column" n="R03">ᄒᆞ여鷄卵흰ᄌᆞ의ᄀᆡ야ᄡᅳ시라地龍즛이</ab>
+<ab xml:id="c059R04" type="column" n="R04">여醋의ᄀᆡ야면포에두음자혀죵乙ᄡᅩ</ab>
+<ab xml:id="c059R05" type="column" n="R05">라陰中이한편이ᄏᆞ거든溫酒의生薑</ab>
+<ab xml:id="c059R06" type="column" n="R06">汁乙치고소곰乙쳐먹으라桑木여름</ab>
+<ab xml:id="c059R07" type="column" n="R07">乙酒의드려醉토록먹으라오돗</ab>
+<ab xml:id="c059R08" type="column" n="R08">리乙구어먹으라발알편부슐쳐말</ab>
+<ab xml:id="c059R09" type="column" n="R09">날七壯식ᄯᅳ고철가로二合乙한숟구먹</ab>
+<ab xml:id="c059R10" type="column" n="R10">식酒의타먹으라</ab>
+<pb n="060" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126839"/>
+<ab xml:id="c060R01" type="column" n="R01">腎中과소腹이져물ᄒᆞᆷ의ᄂᆞᆫ生干과胡椒와蒜子와葱</ab>
+<ab xml:id="c060R02" type="column" n="R02">根乙석거즛ᄧᅵ여黃栢皮의ᄡᆞ셔腎中乙여미라</ab>
+<ab xml:id="c060R03" type="column" n="R03">諸疝症의ᄂᆞᆫ松赤皮乙ᄃᆞ려長服ᄒᆞ면즉게되엿든거</ab>
+<ab xml:id="c060R04" type="column" n="R04">도효과ᄂᆞ니라○陽頭가ᄂᆞᆫᄃᆡ셔물거지거든白沸湯의</ab>
+<ab xml:id="c060R05" type="column" n="R05">소곰녀혀그물의담으라<hi rend="small">無論諸症豆太參一首足用ᄒᆞ면｜神效云々藥于多々衣</hi></ab>
+<ab xml:id="c060R06" type="column" n="R06">二十四風　風者變化無窮百病之長</ab>
+<ab xml:id="c060R07" type="column" n="R07">中風ᄒᆞ여털셩ᄒᆞ거든童便의生干汁乙드려입의</ab>
+<ab xml:id="c060R08" type="column" n="R08">부으라真油乙만히먹으라밋곱의牛角슘乙ᄯᅳ라</ab>
+<ab xml:id="c060R09" type="column" n="R09">한便ᄡᅳ지못ᄒᆞᄂᆞᆫ거슨半身不遂니百會穴乙針</ab>
+<ab xml:id="c060R10" type="column" n="R10">주고太衝과臨泣과구혀라곤슘과合니질골</ab>
+<pb n="061" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126840"/>
+<ab xml:id="c061R01" type="column" n="R01">과승과쟝위듕과그치와환도과合曲과셔간과</ab>
+<ab xml:id="c061R02" type="column" n="R02">녈결과上合니과曲池와肩우과렬링과통니</ab>
+<ab xml:id="c061R03" type="column" n="R03">의이졀멸제乙穴세노날마다針주고左偏乙못</ab>
+<ab xml:id="c061R04" type="column" n="R04">ᄡᅳ거든右偏針주고오약순긔산乙다려먹으라</ab>
+<ab xml:id="c061R05" type="column" n="R05">兩偏다못ᄡᅳ거든全身不遂니냥편다針주라</ab>
+<ab xml:id="c061R06" type="column" n="R06">말乙못ᄒᆞᄂᆞᆫ거슨內中風이니真油乙만히먹으라</ab>
+<ab xml:id="c061R07" type="column" n="R07">人乳五合陳醬五合乙和ᄒᆞ여장々먹으라삼화湯</ab>
+<ab xml:id="c061R08" type="column" n="R08">乙다려먹으라全身不遂의松葉一斤乙가날게</ab>
+<ab xml:id="c061R09" type="column" n="R09">ᄡᅳ으라和于酒一斗水煎三升服之出汗○中風</ab>
+<ab xml:id="c061R10" type="column" n="R10">ᄒᆞ여괴슘거든등의二次회에치피말늘七壯</ab>
+<pb n="062" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126841"/>
+<ab xml:id="c062R01" type="column" n="R01">式ᄯᅳ라○력졀風은마ᄃᆡ며치부어알ᄂᆞᆫ거시니</ab>
+<ab xml:id="c062R02" type="column" n="R02">아픈곳을從ᄒᆞ야針주어피ᄂᆡ고木通乙다려먹</ab>
+<ab xml:id="c062R03" type="column" n="R03">으라○白中風ᄒᆞ여입과눈을기울거든左</ab>
+<ab xml:id="c062R04" type="column" n="R04">승곰과협거과지챵과승장과인듕과肩井과</ab>
+<ab xml:id="c062R05" type="column" n="R05">曲池와合谷乙七々壯式ᄯᅳ라石灰乙醋의묵가에</ab>
+<ab xml:id="c062R06" type="column" n="R06">卵白子의ᄆᆞ라슘ᄒᆞᆫ편의부치라皮麻子乙즛</ab>
+<ab xml:id="c062R07" type="column" n="R07">지어붓치라蘇葉과皮麻子乙석거즛지여</ab>
+<ab xml:id="c062R08" type="column" n="R08">슘ᄒᆞᆫ편의붓치고기와방셤乙ᄒᆞ라비암당</ab>
+<ab xml:id="c062R09" type="column" n="R09">어乙肩아머리乙針주어피ᄂᆡ여슘ᄒᆞᆫ편의</ab>
+<ab xml:id="c062R10" type="column" n="R10">멋ᄀᆞ라皮麻子乙즛지여슘ᄒᆞᆫ손목당위</ab>
+<pb n="063" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126842"/>
+<ab xml:id="c063R01" type="column" n="R01">ᄡᅳ고놋잔을우희노코끓ᄂᆞᆫ물乙그잔의부어</ab>
+<ab xml:id="c063R02" type="column" n="R02">식거든ᄀᆞ라붓고그리ᄒᆞ여乙손바당이ᄯᅡ도록</ab>
+<ab xml:id="c063R03" type="column" n="R03">ᄒᆞ여입과눈이바로도혼만ᄒᆞ라</ab>
+<ab xml:id="c063R04" type="column" n="R04">面中風의입이기우러디거든손목한가온ᄃᆡ</ab>
+<ab xml:id="c063R05" type="column" n="R05">술물방오지을두려조고말치노프고그우의</ab>
+<ab xml:id="c063R06" type="column" n="R06">디졍乙덤고一朔다니면입이발나지ᄂᆞ니라</ab>
+<ab xml:id="c063R07" type="column" n="R07">右便의면왼손목의ᄒᆞ고左便則右乙</ab>
+<ab xml:id="c063R08" type="column" n="R08">手足이절노脉이업고中風한것갓거든뉴</ab>
+<ab xml:id="c063R09" type="column" n="R09">듕듕이니痰이經絡乙눌너긔운이通티못</ab>
+<ab xml:id="c063R10" type="column" n="R10">ᄒᆞ여그러ᄂᆞ니챵이乙<hi rend="small">초도｜쳘이</hi>달인물의白班乙</ab>
+<pb n="064" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126843"/>
+<ab xml:id="c064R01" type="column" n="R01">녀혀<hi rend="small">고러</hi>달여코그르셰붓고그물의누어살</ab>
+<ab xml:id="c064R02" type="column" n="R02">이붓ᄯᅳ록沐浴ᄒᆞ라經에닐지라택이앗가</ab>
+<ab xml:id="c064R03" type="column" n="R03">락이ᄡᅳ고먹업슨것과발목무릅이셔셔</ab>
+<ab xml:id="c064R04" type="column" n="R04">고脉업슨거슨쟝차中風할증이니急히</ab>
+<ab xml:id="c064R05" type="column" n="R05">三里와절골乙ᄯᅳ라머리흔혈乙날후며</ab>
+<ab xml:id="c064R06" type="column" n="R06">오편팔이무거운거슨必中風할증이</ab>
+<ab xml:id="c064R07" type="column" n="R07">니急히曲池와三里乙ᄯᅳ<hi rend="small">ᄯᅳ</hi>라○時々어즐</ab>
+<ab xml:id="c064R08" type="column" n="R08">ᄒᆞ고或아득ᄒᆞ며업더질듯ᄒᆞ거나연</ab>
+<ab xml:id="c064R09" type="column" n="R09">신中의ᄉᆞ리입고힘줄이늘먹일젹</ab>
+<ab xml:id="c064R10" type="column" n="R10">이잇거도<hi rend="small">나</hi>四肢잘니거다ᄒᆞᄂᆞᆫ거슨다中風</ab>
+<pb n="065" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126844"/>
+<ab xml:id="c065R01" type="column" n="R01">할증이니急히뒤듕穴을ᄯᅳ<hi rend="small">ᄯᅳ</hi>라</ab>
+<ab xml:id="c065R02" type="column" n="R02">二十五破傷風角弓</ab>
+<ab xml:id="c065R03" type="column" n="R03">헌ᄃᆡ샹ᄒᆞᆫ거시아무지못ᄒᆞ여셔破傷風</ab>
+<ab xml:id="c065R04" type="column" n="R04">ᄒᆞ거든黃蜜한덩이乙더운물의담가더</ab>
+<ab xml:id="c065R05" type="column" n="R05">운김의傷處의붓쳐식거든가라ᄒᆞ여누</ab>
+<ab xml:id="c065R06" type="column" n="R06">른믈이면통져일나니라쳔남셩을즛ᄧᅵ</ab>
+<ab xml:id="c065R07" type="column" n="R07">붓치라○샹한곳이일흠ᄒᆞ며角弓되</ab>
+<ab xml:id="c065R08" type="column" n="R08">거든위듕과신멱乙針주고百會과神庭</ab>
+<ab xml:id="c065R09" type="column" n="R09">과디텰을三七壯식ᄯᅳ라틔금의우ᄌᆞ슘</ab>
+<ab xml:id="c065R10" type="column" n="R10">눈無數히ᄒᆞ라ᄯᅳ증의굼벵이를잡아ᄯᅳ</ab>
+<pb n="066" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126845"/>
+<ab xml:id="c066R01" type="column" n="R01">리편乙부질고汁乙ᄂᆡ여先傷処의바르고溫</ab>
+<ab xml:id="c066R02" type="column" n="R02">水의타먹고發汗ᄒᆞ라大雄鷄乙비알갈나더</ab>
+<ab xml:id="c066R03" type="column" n="R03">운김의허쳐의부치라藥艾乙샹쳐의부치고</ab>
+<ab xml:id="c066R04" type="column" n="R04">尾와당슘乙ᄒᆞ라○唐ᄭᅡ옷바귀련편으로갈</ab>
+<ab xml:id="c066R05" type="column" n="R05">게든닙三个乙ᄡᅳ려먹으라</ab>
+<ab xml:id="c066R06" type="column" n="R06">二十六寒</ab>
+<ab xml:id="c066R07" type="column" n="R07">外感風寒症의ᄂᆞᆫ寒熱ᄒᆞ며咳嗽잇고鼻塞</ab>
+<ab xml:id="c066R08" type="column" n="R08">ᄒᆞ고사지과녁졀을알ᄂᆞᆫ거스니蘇葉이나金</ab>
+<ab xml:id="c066R09" type="column" n="R09">銀花나게듕이나ᄃᆞ려먹고發汗ᄒᆞ라葱根</ab>
+<ab xml:id="c066R10" type="column" n="R10">ᄃᆞ려먹고日々出汗ᄒᆞ라木米粥이나白沸湯</ab>
+<pb n="067" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126846"/>
+<ab xml:id="c067R01" type="column" n="R01">이나먹고슘지라○냥감샹寒은內外다傷</ab>
+<ab xml:id="c067R02" type="column" n="R02">ᄒᆞᆫ병이니몸이달며속이煩熱ᄒᆞ여頭痛ᄒᆞ며</ab>
+<ab xml:id="c067R03" type="column" n="R03">긔운이困ᄒᆞ여놉기됴와ᄒᆞ며飮食못먹고알</ab>
+<ab xml:id="c067R04" type="column" n="R04">ᄂᆞᆫ거시니蘇葉生干의ᄡᆞ려먹고슘지라슘乙順히</ab>
+<ab xml:id="c067R05" type="column" n="R05">ᄂᆡ지못ᄒᆞ여든濁酒의蜜과白班乙녀혀묘수위</ab>
+<ab xml:id="c067R06" type="column" n="R06">게말려굼벵이ᄒᆞᆫ나흘<hi rend="small">거라</hi>ᄯᅩᄒᆞᆫᄡᅳᆨ의쳐와作</ab>
+<ab xml:id="c067R07" type="column" n="R07">末ᄒᆞ여ᄃᆞ려먹으면出汗절노ᄒᆞᄂᆞ니라</ab>
+<ab xml:id="c067R08" type="column" n="R08">傷寒의飮食못먹ᄂᆞᆫ거슨例事라</ab>
+<ab xml:id="c067R09" type="column" n="R09">소곰즙의秋子과木麥과生皮栗을갈가녀ᄡᅩ</ab>
+<ab xml:id="c067R10" type="column" n="R10">묵근후의金銀花水和湯ᄒᆞ고ᄯᅩ生干乙녀혀너</ab>
+<pb n="068" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126847"/>
+<ab xml:id="c068R01" type="column" n="R01">으라○傷寒의犯色ᄒᆞ고重ᄒᆞ거든남의녀집</ab>
+<ab xml:id="c068R02" type="column" n="R02">의오좀三合과清酒二合真油一合ᄋᆞᆯᄒᆞ여六合이五</ab>
+<ab xml:id="c068R03" type="column" n="R03">合되거든<hi rend="small">녀</hi>온김의먹고슘니라슘닌후의차도치</ab>
+<ab xml:id="c068R04" type="column" n="R04">아니ᄒᆞ거든곳쳐ᄒᆞ여먹으라○소면감샹은못</ab>
+<ab xml:id="c068R05" type="column" n="R05">슴증이니머리과몸乙알흐며치운듯ᄒᆞ며몸이발<hi rend="small">달며</hi></ab>
+<ab xml:id="c068R06" type="column" n="R06">담긔이시며목이말으며말이과같이脉업슨듯ᄒᆞ</ab>
+<ab xml:id="c068R07" type="column" n="R07">며졈이困ᄒᆞ여앓ᄂᆞᆫ거시니슘乙약간너고溫室날도</ab>
+<ab xml:id="c068R08" type="column" n="R08">도되흘면됴흐리라○음증傷寒은안스로든</ab>
+<ab xml:id="c068R09" type="column" n="R09">病이니當初의한슉ᄒᆞ여알아內熱노漸成되</ab>
+<ab xml:id="c068R10" type="column" n="R10">몸은다더아니ᄒᆞ고발ᄯᅩ취혀熱이極盛ᄒᆞ면讝</ab>
+<pb n="069" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126848"/>
+<ab xml:id="c069R01" type="column" n="R01">語ᄒᆞ거든濁酒一升의ᄭᅡᆺ치알머치녀코白班乙소</ab>
+<ab xml:id="c069R02" type="column" n="R02">ᄃᆡ로마쳐녀혀모酒되게ᄒᆞ면귬벵이一个乙기껏먹</ab>
+<ab xml:id="c069R03" type="column" n="R03">우희치와作末ᄒᆞ여그술의타더운김의먹으라</ab>
+<ab xml:id="c069R04" type="column" n="R04">슘이절노나ᄂᆞ니라이藥名은노일湯이라길셕</ab>
+<ab xml:id="c069R05" type="column" n="R05">ᄒᆞ거든人糞乙限一椀吐飮之○傷寒니로되</ab>
+<ab xml:id="c069R06" type="column" n="R06">거든鼠矢二合人糞묵근것으로三合묵근쌀二合生</ab>
+<ab xml:id="c069R07" type="column" n="R07">干一合椒<hi rend="small">고초</hi>殼一合川椒一合乙合ᄒᆞ여목그며집히</ab>
+<ab xml:id="c069R08" type="column" n="R08">ᄡᅥ여물一斗부어五升되게달려一日三時로먹기</ab>
+<ab xml:id="c069R09" type="column" n="R09">을連ᄒᆞ여쟝멱ᄒᆞ여一月을飮之ᄒᆞ라이약은</ab>
+<ab xml:id="c069R10" type="column" n="R10">鼠矢人糞湯이라○음한은골열이한독</ab>
+<pb n="070" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126849"/>
+<ab xml:id="c070R01" type="column" n="R01">의傷ᄒᆞ여精神아득ᄒᆞ고죽기頃刻의잇ᄂᆞᆫ병이니</ab>
+<ab xml:id="c070R02" type="column" n="R02">急히溫酒의生干汁드려입의부으며葱根乙즛</ab>
+<ab xml:id="c070R03" type="column" n="R03">ᄧᅵ여ᄇᆡ곱의부치고기왓댱乙발의날노슘질ᄒᆞ라</ab>
+<ab xml:id="c070R04" type="column" n="R04">病人兩手以火溫之ᄒᆞ며臍腹以手摩之</ab>
+<ab xml:id="c070R05" type="column" n="R05">二十七暑　靜而得之謂中暑動而得之謂中暍</ab>
+<ab xml:id="c070R06" type="column" n="R06">더위막혀氣絶ᄒᆞ거든扶之ᄒᆞ여그늘의드려누이</ab>
+<ab xml:id="c070R07" type="column" n="R07">고路中의더온흙을파다가ᄇᆡ곱乙흘녀슘ᄡᆞ고</ab>
+<ab xml:id="c070R08" type="column" n="R08">其中소곰乙두라即時로ᄭᆡᄂᆞ니此時의冷水乙</ab>
+<ab xml:id="c070R09" type="column" n="R09">먹이디말나먹기면죽ᄂᆞ니生干이나蒜子나溫水</ab>
+<ab xml:id="c070R10" type="column" n="R10">의가라먹으라슈변의溫水乙부러물슘탕우</ab>
+<pb n="071" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126850"/>
+<ab xml:id="c071R01" type="column" n="R01">의노화더운긔운이들게ᄒᆞ라○더위드러病</ab>
+<ab xml:id="c071R02" type="column" n="R02">勢重ᄒᆞ거든鷄卵膽乙다ᄉᆞᆺ식먹으라밤곱이乙</ab>
+<ab xml:id="c071R03" type="column" n="R03">ᄃᆞ려먹으라○더위드러當々ᄒᆞ거든黃土水乙먹</ab>
+<ab xml:id="c071R04" type="column" n="R04">으라마즙乙먹으라</ab>
+<ab xml:id="c071R05" type="column" n="R05">二十八濕　諸濕腫滿皆屬於脾</ab>
+<ab xml:id="c071R06" type="column" n="R06">濕病의붓지浮氣이셔멋거나骨節이무겁</ab>
+<ab xml:id="c071R07" type="column" n="R07">고시거든雲陰한날이면더ᄒᆞ거나ᄒᆞᄂᆞᆫ거슨삼듕</ab>
+<ab xml:id="c071R08" type="column" n="R08">십피乙다려먹으라作末酒의타먹으라밤셩이고</ab>
+<ab xml:id="c071R09" type="column" n="R09">거포자리오기나猪肉長服ᄒᆞ라오울이고기乙먹</ab>
+<ab xml:id="c071R10" type="column" n="R10">고그가죡乙ᄡᅳ라두고其上의셔居處ᄒᆞ면濕病</ab>
+<pb n="072" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126851"/>
+<ab xml:id="c072R01" type="column" n="R01">自然낫ᄂᆞ니라何首烏乙作末ᄒᆞ여二匙式酒의和</ab>
+<ab xml:id="c072R02" type="column" n="R02">飮ᄒᆞ기乙二朔乙ᄒᆞ라○등이ᄎᆞ고ᄲᅧ시며ᄂᆞᆫ거슨</ab>
+<ab xml:id="c072R03" type="column" n="R03">風濕이니足場의皮麻子油乙호락기바<hi rend="small">르</hi>고支難히</ab>
+<ab xml:id="c072R04" type="column" n="R04">불ᄡᅩ이라셰년가지겁질乙醋의담가다가當処의</ab>
+<ab xml:id="c072R05" type="column" n="R05">부치라</ab>
+<ab xml:id="c072R06" type="column" n="R06">二十九火　五行各一而惟火有二曰君火相火經曰一水不</ab>
+<ab xml:id="c072R07" type="column" n="R07">能勝二火者是也乃元氣之賊也又諸逆衝上皆</ab>
+<ab xml:id="c072R08" type="column" n="R08">屬於火又曰惡病之謂火</ab>
+<ab xml:id="c072R09" type="column" n="R09">飮食못먹고긔슘ᄂᆞᆫ것과飽腹ᄒᆞ고트름種々나ᄂᆞᆫ</ab>
+<ab xml:id="c072R10" type="column" n="R10">것과時々노나체上氣ᄒᆞᆫ것과속이뻔열ᄒᆞ여</ab>
+<pb n="073" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126852"/>
+<ab xml:id="c073R01" type="column" n="R01">몸이녹ᄂᆞᆫ듯ᄒᆞ여真液이말나날로여외여가ᄂᆞᆫ</ab>
+<ab xml:id="c073R02" type="column" n="R02">과것手足아픈것과수족ᄒᆞ고上氣ᄒᆞᄂᆞᆫ거슨다火</ab>
+<ab xml:id="c073R03" type="column" n="R03">이니童便의生干汁드려먹기乙오ᄅᆡᄒᆞ고重ᄒᆞ</ab>
+<ab xml:id="c073R04" type="column" n="R04">거든한홉술먹으라人參七分과麝香七分과</ab>
+<ab xml:id="c073R05" type="column" n="R05">甘草와세가지乙水一升의半升되게달혀朝々服之</ab>
+<ab xml:id="c073R06" type="column" n="R06">三十痰　痰者真液之異名也氣平則痰散無氣</ab>
+<ab xml:id="c073R07" type="column" n="R07">不平則痰聚而有症痰之謂痰十病九痰</ab>
+<ab xml:id="c073R08" type="column" n="R08">牽引ᄒᆞᄂᆞᆫ痰과留住ᄒᆞᄂᆞᆫ痰의ᄂᆞᆫ醋의生清을和</ab>
+<ab xml:id="c073R09" type="column" n="R09">ᄒᆞ여만히먹으라或牽引ᄒᆞ거든紅花달乙먹으라</ab>
+<ab xml:id="c073R10" type="column" n="R10">痰으로一身中의成塊ᄒᆞ엿거든白班과소곰과合</ab>
+<pb n="074" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126853"/>
+<ab xml:id="c074R01" type="column" n="R01">즙乙生清의ᄆᆞ라발르라天南星根이나土蓮根이나</ab>
+<ab xml:id="c074R02" type="column" n="R02">醋의나鷄卵汁의ᄆᆞ라부치라益母草乙즛ᄧᅵ셔</ab>
+<ab xml:id="c074R03" type="column" n="R03">醋의부치라樑上塵乙醋의ᄆᆞ라부치라</ab>
+<ab xml:id="c074R04" type="column" n="R04">乳上諸痰의ᄂᆞᆫ鷄羽와亂髮과菉豆末乙含와</ab>
+<ab xml:id="c074R05" type="column" n="R05">作末ᄒᆞ여鷄卵當子共塩同和付之</ab>
+<ab xml:id="c074R06" type="column" n="R06">痰이팔이나다리의나드러오ᄅᆡ알커든산지차乙</ab>
+<ab xml:id="c074R07" type="column" n="R07">먹으라손지ᄒᆞ명기ᄂᆞᆫ법은生桑枝乙물의티</ab>
+<ab xml:id="c074R08" type="column" n="R08">와웃허물乙벗기고맛모식ᄡᅳ흔아노라케복</ab>
+<ab xml:id="c074R09" type="column" n="R09">가一升乙만드라말五合묵게붓고水一斗부어묵</ab>
+<ab xml:id="c074R10" type="column" n="R10">ᄒᆞᆫ말이물스도록달려一日三時式服之ᄒᆞ라若</ab>
+<pb n="075" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126854"/>
+<ab xml:id="c075R01" type="column" n="R01">之之則更爲之葛根乙ᄒᆞ여셔醋의ᄀᆡ야ᄡᅳ시라삿거</ab>
+<ab xml:id="c075R02" type="column" n="R02">乙<hi rend="small">되숭이｜셸리</hi>즛ᄧᅵ여醋의ᄀᆡ야ᄡᅳ시라다려도먹으라</ab>
+<ab xml:id="c075R03" type="column" n="R03">痰腫터진후의도디아니ᄒᆞ거든쥐엄나무와皮麻子</ab>
+<ab xml:id="c075R04" type="column" n="R04">와손고기根乙鷄卵白子의즛ᄧᅵ여붓치라蜜汁이니</ab>
+<ab xml:id="c075R05" type="column" n="R05">지고도ᄂᆞ니라留痰이盛ᄒᆞ거든人乳汁의ᄇᆡ乙다리고</ab>
+<ab xml:id="c075R06" type="column" n="R06">물乙먹으라大棗과菉豆乙즛쳐녀허두루눅게生</ab>
+<ab xml:id="c075R07" type="column" n="R07">ᄊᆞᆯ과삼비쳐粥乙ᄡᅮ여服之생의痰盛ᄒᆞᆫ合이粥乙</ab>
+<ab xml:id="c075R08" type="column" n="R08">種々服之ᄒᆞ면痰이업ᄂᆞ니라生栗과大棗乙즛쳐닛</ab>
+<ab xml:id="c075R09" type="column" n="R09">고唐椒乙수반녀혀달혀種々服之</ab>
+<ab xml:id="c075R10" type="column" n="R10">三十一瘟疫　瘟疫者傳染之病天行時氣或冬傷寒春成瘟疫</ab>
+<pb n="076" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126855"/>
+<ab xml:id="c076R01" type="column" n="R01">염병시초의紅豆<hi rend="small">뉵두</hi>乙服之<hi rend="small">복ᄒᆞ라</hi>人糞乙<hi rend="small">산똥을환ᄃᆡ</hi>黃土여석거清<hi rend="small">쳥</hi></ab>
+<ab xml:id="c076R02" type="column" n="R02">蜜<hi rend="small">밀</hi>발나ᄌᆞ어白沸湯<hi rend="small">ᄇᆡᆨ비탕</hi>의우려一封<hi rend="small">ᄒᆞᆫ복</hi>式服之ᄒᆞ고煩<hi rend="small">번</hi></ab>
+<ab xml:id="c076R03" type="column" n="R03">熱<hi rend="small">열</hi>ᄒᆞ거든미음의月經水<hi rend="small">월경슈</hi>을녀허服之<hi rend="small">먹으라</hi>湯水服之<hi rend="small">탕슈먹으라</hi></ab>
+<ab xml:id="c076R04" type="column" n="R04">리기ᄒᆞ거든月經水을마녀脉之뒤희알늘七壯ᄯᅳ라</ab>
+<ab xml:id="c076R05" type="column" n="R05">熱<hi rend="small">열</hi>이極盛<hi rend="small">극셩</hi>한후의눈이물그면상초熱<hi rend="small">열</hi>이니急ᄒᆞ</ab>
+<ab xml:id="c076R06" type="column" n="R06">고눈이누르며즁초熱<hi rend="small">열</hi>이니煩<hi rend="small">번</hi>ᄒᆞ고눈이물그면회</ab>
+<ab xml:id="c076R07" type="column" n="R07">초熱<hi rend="small">열</hi>이니遲<hi rend="small">지</hi>ᄒᆞ니라此時猪糞<hi rend="small">져분돗실ᄉᆞᆷ</hi>乙一抄만ᄒᆞ고</ab>
+<ab xml:id="c076R08" type="column" n="R08">ᄒᆞ고或아니ᄒᆞ여쟝<hi rend="small">황토일곱을</hi>면黃土一升乙담고其上<hi rend="small">기샹</hi>의술</ab>
+<ab xml:id="c076R09" type="column" n="R09">ᄂᆞᆫ물ᄋᆞᆯ三升<hi rend="small">세되</hi>乙붓고그우乙지근々눌너물이다두</ab>
+<ab xml:id="c076R10" type="column" n="R10">러가거든其上<hi rend="small">기샹</hi>의면<hi rend="small">먼져</hi>포을더고兵여ᄒᆞᄂᆞᆫ질ᄒᆞ</ab>
+<pb n="077" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126856"/>
+<ab xml:id="c077R01" type="column" n="R01">시근후의ᄒᆞᆫ封式<hi rend="small">봉식</hi>먹으라열々소ᄂᆞ여슈이吐血<hi rend="small">토혈</hi></ab>
+<ab xml:id="c077R02" type="column" n="R02">ᄒᆞ거시니치위슘기乙가ᄂᆞ리粥<hi rend="small">죽</hi>물이나人糞<hi rend="small">인분</hi></ab>
+<ab xml:id="c077R03" type="column" n="R03">水<hi rend="small">슈</hi>나슘기잇도록만히먹이고그래도더디거</ab>
+<ab xml:id="c077R04" type="column" n="R04">든手足<hi rend="small">슈족</hi>굼ᄉᆞ乙針<hi rend="small">침</hi>주라○染病<hi rend="small">염병</hi>이熱<hi rend="small">열</hi>이盛</ab>
+<ab xml:id="c077R05" type="column" n="R05">ᄒᆞ고몸이시근거슨熱<hi rend="small">열</hi>이다안스로귀힌거시니</ab>
+<ab xml:id="c077R06" type="column" n="R06">冷<hi rend="small">ᄂᆡᆼ</hi>술여술먹이고몸이나ᄂᆞᆫ거슨熱<hi rend="small">열</hi>이들니고슘</ab>
+<ab xml:id="c077R07" type="column" n="R07">니고쳐ᄒᆞᄂᆞᆫ熱<hi rend="small">열</hi>이니더온거슬먹거슘녀케乙가다니</ab>
+<ab xml:id="c077R08" type="column" n="R08">라○病人<hi rend="small">병인</hi>이먹은것업셔비부르거든皮油<hi rend="small">괴맛기름</hi></ab>
+<ab xml:id="c077R09" type="column" n="R09">乙부어ᄒᆞᆫ효ᄒᆞ고天南星셩즙당乙먹이라痰<hi rend="small">담</hi></ab>
+<ab xml:id="c077R10" type="column" n="R10">이盛<hi rend="small">셩</hi>ᄒᆞ거든졍의미乙ᄭᅳᆯ여먹기라川椒<hi rend="small">쳔쵸</hi>와生<hi rend="small">ᄉᆡᆼ</hi></ab>
+<pb n="078" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126857"/>
+<ab xml:id="c078R01" type="column" n="R01">薑<hi rend="small">강</hi>다린물의五味子<hi rend="small">오미ᄌᆞ</hi>乙됴가우려먹이</ab>
+<ab xml:id="c078R02" type="column" n="R02">라大棗<hi rend="small">대조</hi>와菉豆<hi rend="small">녹두</hi>맛치녀허무로게ᄒᆞ여</ab>
+<ab xml:id="c078R03" type="column" n="R03">그라쌀녀혀粥<hi rend="small">죽</hi>ᄡᅮ어먹거라生栗<hi rend="small">생률</hi>과디초</ab>
+<ab xml:id="c078R04" type="column" n="R04">乙갓치녀코唐椒<hi rend="small">당초</hi>乙반절녀쳐ᄃᆞ려먹거</ab>
+<ab xml:id="c078R05" type="column" n="R05">라吐血<hi rend="small">토혈</hi>한後<hi rend="small">후</hi>의건긔잇ᄂᆞᆫ飮食<hi rend="small">음식</hi>乙먹기</ab>
+<ab xml:id="c078R06" type="column" n="R06">더빨나먹기면도로알ᄂᆞ니니粥<hi rend="small">죽</hi></ab>
+<ab xml:id="c078R07" type="column" n="R07">乙먹거니망에여든못ᄒᆞᆫᄃᆡ메기라</ab>
+<ab xml:id="c078R08" type="column" n="R08">젹々먹기라오뎔후의방乙먹으라</ab>
+<ab xml:id="c078R09" type="column" n="R09">샹한도한가지라</ab>
+<ab xml:id="c078R10" type="column" n="R10">三十二診脉<hi rend="small">浮沉遲數四脉浮則風沉則寒遲則｜冷數熱右寸　心小腸關脉肝膽尺</hi></ab>
+<pb n="079" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126858"/>
+<ab xml:id="c079R01" type="column" n="R01">효구脉시작락脉과ᄒᆞᆫ슈脉과구인脉이不同ᄒᆞ다</ab>
+<ab xml:id="c079R02" type="column" n="R02">작락脉은산게잡은듯잘ᄉᆞᆯ멋쳐헤지못ᄒᆞᄂᆞᆫ脉</ab>
+<ab xml:id="c079R03" type="column" n="R03">시오하유脉은ᄡᆞ노ᄂᆞᆫ듯굿져ᄂᆞ거ᄡᆞ로멱이오구</ab>
+<ab xml:id="c079R04" type="column" n="R04">인멱은무거어음죽어ᄂᆞᆫ빗셔라흉악젹과멋물</ab>
+<ab xml:id="c079R05" type="column" n="R05">멱셔셤으션不吉ᄒᆞ니라○흉악멱은멸등의</ab>
+<ab xml:id="c079R06" type="column" n="R06">다층칠수의오명ᄒᆞ멱손발살젼복ᄒᆞ치반</ab>
+<ab xml:id="c079R07" type="column" n="R07">편어니사나희ᄂᆞᆫ右便乙보고女人은左便乙보라</ab>
+<ab xml:id="c079R08" type="column" n="R08">三十三察色</ab>
+<ab xml:id="c079R09" type="column" n="R09">혀붓고불알어드러ᄡᅳ이ᄂᆞᆫ것과입乙버려슘</ab>
+<ab xml:id="c079R10" type="column" n="R10">이쳔촉ᄒᆞ여업되오도나려ᄂᆞᆫ알긔바로ᄯᅳ이</ab>
+<pb n="080" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126859"/>
+<ab xml:id="c080R01" type="column" n="R01">ᄂᆞᆫ것과눈ᄌᆞ위셰지ᄂᆞᆫ것과소리셰여지ᄂᆞᆫ것과</ab>
+<ab xml:id="c080R02" type="column" n="R02">머리져즛기고코의기운멋과눈의ᄡᆞ미셰발듯</ab>
+<ab xml:id="c080R03" type="column" n="R03">말멱셔입슨것과어긔것업시ᄇᆡ부은듯ᄒᆞ고</ab>
+<ab xml:id="c080R04" type="column" n="R04">ᄇᆡ곱어내며ᄂᆞᆫ것과효ᄌᆞ그치ᄂᆞᆫ것과두슘의불</ab>
+<ab xml:id="c080R05" type="column" n="R05">그빗나ᄂᆞᆫ것과낫치붉근티붓ᄂᆞᆫ것과코빗</ab>
+<ab xml:id="c080R06" type="column" n="R06">치거믄빗나ᄂᆞᆫ것과죠리안졉지못ᄒᆞᄂᆞᆫ것</ab>
+<ab xml:id="c080R07" type="column" n="R07">과혀슬놀ᄅᆡ여붓어도ᄡᅳ려ᄂᆞᆫ것과ᄂᆞᆫ불길ᄒᆞᄂᆞ</ab>
+<ab xml:id="c080R08" type="column" n="R08">傷寒의過時ᄒᆞ도록슘못ᄂᆡᄂᆞᆫ것과슘낸후</ab>
+<ab xml:id="c080R09" type="column" n="R09">의열이셩ᄒᆞᄂᆞᆫ것과飮食의구역ᄒᆞᄂᆞᆫ것과니</ab>
+<ab xml:id="c080R10" type="column" n="R10">질되ᄂᆞᆫ것과다不吉ᄒᆞ니라○눈이누른것과코이</ab>
+<pb n="081" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126860"/>
+<ab xml:id="c081R01" type="column" n="R01">희나ᄂᆞᆫ것시발조된후의물을졸ᄭᆞᄒᆞᄂᆞᆫ거</ab>
+<ab xml:id="c081R02" type="column" n="R02">슨다吉ᄒᆞ니라</ab>
+<ab xml:id="c081R03" type="column" n="R03">三十四咳嗽</ab>
+<ab xml:id="c081R04" type="column" n="R04">熱咳嗽의ᄂᆞᆫ童便乙데이고生干汁乙드려오</ab>
+<ab xml:id="c081R05" type="column" n="R05">ᄅᆡ먹으라○冷咳嗽의ᄂᆞᆫ天花粉<hi rend="small">ᄒᆞᄂᆞᆯ슈이｜ᄲᅮ치겁질</hi></ab>
+<ab xml:id="c081R06" type="column" n="R06">과冰<hi rend="small">수</hi>ᄯᅧᄆᆞ로와석거生干ᄃᆞ린물의드려</ab>
+<ab xml:id="c081R07" type="column" n="R07">長服ᄒᆞ라○痰咳嗽의ᄂᆞᆫ生干과天南星</ab>
+<ab xml:id="c081R08" type="column" n="R08">과半夏<hi rend="small">괴두｜붓</hi>과胡椒과川椒乙ᄃᆞ려<hi rend="small">生清乙타</hi>먹으라</ab>
+<ab xml:id="c081R09" type="column" n="R09">傷寒咳嗽의ᄂᆞᆫ鼠矢과人糞乙一月먹으라</ab>
+<ab xml:id="c081R10" type="column" n="R10">쳔촉ᄒᆞ거든胡椒乙빗어막아구어먹으라</ab>
+<pb n="082" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126861"/>
+<ab xml:id="c082R01" type="column" n="R01">胡椒나川椒乙ᄃᆞ려먹으라○土疾咳嗽의ᄂᆞᆫ蒼</ab>
+<ab xml:id="c082R02" type="column" n="R02">木과乾葛<hi rend="small">마른｜측</hi>乙ᄒᆞᆫᄃᆡ다려먹으라干汁五合과</ab>
+<ab xml:id="c082R03" type="column" n="R03">梨汁一合生清<hi rend="small">五</hi>合乙열소솜ᄃᆞ려먹으라십년</ab>
+<ab xml:id="c082R04" type="column" n="R04">塘中水乙<hi rend="small">친창갓잇｜물이라</hi>ᄒᆞᆫ되식먹으라限三夜飮之</ab>
+<ab xml:id="c082R05" type="column" n="R05">諸咳嗽의膏盲五百壯肺兪三百壯氣海一百壯ᄯᅳ</ab>
+<ab xml:id="c082R06" type="column" n="R06">되ᄯᅩ젹아든下三里乙七壯式ᄯᅳ라新造菉糖水乙먹</ab>
+<ab xml:id="c082R07" type="column" n="R07">으라두룽과乙作末ᄒᆞ여生清의ᄆᆞ라먹으라五豆와</ab>
+<ab xml:id="c082R08" type="column" n="R08">胡椒와川椒乙長服ᄒᆞ여<hi rend="small">멱｜쥐</hi>乙살의와반乙먹</ab>
+<ab xml:id="c082R09" type="column" n="R09">혀土餅裏의녀혀손나먹음의드려먹으라</ab>
+<ab xml:id="c082R10" type="column" n="R10">猪의허파ᄒᆞᆫ로乙헐이ᄡᆞ고杏仁乙ᄡᅳᆨ두ᄡᅳᆨ머허</ab>
+<pb n="083" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126862"/>
+<ab xml:id="c083R01" type="column" n="R01">고病人의나과갓치ᄒᆞ여허굿乙궁글슘스고슘右</ab>
+<ab xml:id="c083R02" type="column" n="R02">부에ᄯᅳ니아杏仁乙<hi rend="small">에</hi>ᄡᅵ허고그혀진만먹으라</ab>
+<ab xml:id="c083R03" type="column" n="R03">三十五飮食</ab>
+<ab xml:id="c083R04" type="column" n="R04">飮食체ᄒᆞ여나려가아니ᄒᆞ거ᄂᆞ먹으면효도吐</ab>
+<ab xml:id="c083R05" type="column" n="R05">ᄒᆞ거든下三里乙針주고소곰乙니의물져<hi rend="small">호</hi>고溫</ab>
+<ab xml:id="c083R06" type="column" n="R06">水의양치ᄒᆞ여ᄉᆞ기기乙그증엽도록ᄒᆞ고작셜</ab>
+<ab xml:id="c083R07" type="column" n="R07">乙ᄃᆞ려먹으라○飮食不下以鐵落和酒服之</ab>
+<ab xml:id="c083R08" type="column" n="R08">飮食口味업고살과업거든거뭇멋즙長服ᄒᆞ라</ab>
+<ab xml:id="c083R09" type="column" n="R09">삼듀根乙作末ᄒᆞ여酒이나粥의나和飮ᄒᆞ라</ab>
+<ab xml:id="c083R10" type="column" n="R10">술먹고샹ᄒᆞ거든葛根乙즛ᄧᅵ여물의걸너먹으라</ab>
+<pb n="084" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126863"/>
+<ab xml:id="c084R01" type="column" n="R01">三十六積聚　積者臟病也一曰氣積胸滿脇痛二</ab>
+<ab xml:id="c084R02" type="column" n="R02">曰痎積周身關節之痛三曰熱積目脹小便赤四曰</ab>
+<ab xml:id="c084R03" type="column" n="R03">痰積胸滿動則喘五曰血積四肢不無力六曰食積</ab>
+<ab xml:id="c084R04" type="column" n="R04">噫氣呑酸黃瘦鼓脹之病亦自食積而成</ab>
+<ab xml:id="c084R05" type="column" n="R05">腹中積聚졍긔찬즙의ᄂᆞᆫᄇᆡ곱穴乙三七壯ᄯᅳ라</ab>
+<ab xml:id="c084R06" type="column" n="R06">샹슉<hi rend="small">지리｜강의</hi>乙즛ᄧᅵ여보의ᄡᅡ셔붓우의김을녀담쳐</ab>
+<ab xml:id="c084R07" type="column" n="R07">의슘질ᄒᆞ라도양根술의달여長服ᄒᆞ라</ab>
+<ab xml:id="c084R08" type="column" n="R08">白馬오좀乙데위生干汁<hi rend="small">도</hi>드려一月乙服之黃狗乙잡</ab>
+<ab xml:id="c084R09" type="column" n="R09">아솟의녀코空缸乙묻고기乙맛초와ᄡᅮ의붓고공구</ab>
+<ab xml:id="c084R10" type="column" n="R10">의물피여그기름<hi rend="small">이</hi>空缸나리거든그기름乙먹으라</ab>
+<pb n="085" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126864"/>
+<ab xml:id="c085R01" type="column" n="R01">젹이치밀거든자무우ᄡᅵ과生干乙醋의소라겁질乙</ab>
+<ab xml:id="c085R02" type="column" n="R02">乙含와녀혀服之少許</ab>
+<ab xml:id="c085R03" type="column" n="R03">三十七關格</ab>
+<ab xml:id="c085R04" type="column" n="R04">關格은上不得吐下不得小便不通ᄒᆞ여飮食먹어</ab>
+<ab xml:id="c085R05" type="column" n="R05">목의니ᄂᆞᆷ지못ᄒᆞ거든즉어니即時人中乙針주고ᄇᆡ곱</ab>
+<ab xml:id="c085R06" type="column" n="R06">의소곰슘고牛角슘ᄒᆞ며童便一種子의飮之生干</ab>
+<ab xml:id="c085R07" type="column" n="R07">汁乙드려먹으면즉효니라</ab>
+<ab xml:id="c085R08" type="column" n="R08">三十八噎膈　痰與氣搏而成</ab>
+<ab xml:id="c085R09" type="column" n="R09">목이멱거飮食심기디못ᄒᆞ고먹은거슨或吐ᄒᆞ거든</ab>
+<ab xml:id="c085R10" type="column" n="R10">期穴과中脘穴과手長指中節乙ᄯᅳ라生干果木果</ab>
+<pb n="086" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126865"/>
+<ab xml:id="c086R01" type="column" n="R01">乙흘히되려머그라부딋者라牛乳一盞과童便二</ab>
+<ab xml:id="c086R02" type="column" n="R02">盞과날무汁一盞乙和ᄒᆞ여머그라날무과大棗乙</ab>
+<ab xml:id="c086R03" type="column" n="R03">ᄒᆞᆫ듸드려머그라枕頭의게ᄂᆞᆫ淸蜜에和ᄒᆞ여머그라</ab>
+<ab xml:id="c086R04" type="column" n="R04">三十九驚怖</ab>
+<ab xml:id="c086R05" type="column" n="R05">경풍은무셔온일업시무어셔ᄒᆞᄂᆞᆫ증이오</ab>
+<ab xml:id="c086R06" type="column" n="R06">경풍은놀나온<hi rend="small">일</hi>업시놀나와ᄒᆞᄂᆞᆫ증이니고황</ab>
+<ab xml:id="c086R07" type="column" n="R07">穴과황문穴과심유穴과시문穴과양계穴乙灸라</ab>
+<ab xml:id="c086R08" type="column" n="R08">四十嘔吐<hi rend="small">라</hi></ab>
+<ab xml:id="c086R09" type="column" n="R09">구토ᄂᆞᆫ게오ᄂᆞᆫ증이니날무乙세쪽에말나물현을</ab>
+<ab xml:id="c086R10" type="column" n="R10">븟쳐두고맑은즙의소곰乙녀코조쳐달혀뎌멀</ab>
+<pb n="087" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126866"/>
+<ab xml:id="c087R01" type="column" n="R01">少々含으되오ᄅᆡᄒᆞ여물의녀혀젓쳐물의무더주</ab>
+<ab xml:id="c087R02" type="column" n="R02">어즉디이粥의도타먹고져보머그라半夏과날무과</ab>
+<ab xml:id="c087R03" type="column" n="R03">ᄒᆞᆫ듸드려머그라솜灰乙묵근어글아걸너날무汁의</ab>
+<ab xml:id="c087R04" type="column" n="R04">和ᄒᆞ야머그라</ab>
+<ab xml:id="c087R05" type="column" n="R05">四十一吐血</ab>
+<ab xml:id="c087R06" type="column" n="R06">피토ᄒᆞ거든부채솟의빗니초방乙타머그라흑박</ab>
+<ab xml:id="c087R07" type="column" n="R07">업거나업시일이ᄂᆞᆫ드려머그라童便의薑汁타머그라</ab>
+<ab xml:id="c087R08" type="column" n="R08">伏龍肝冷水걸너머그라</ab>
+<ab xml:id="c087R09" type="column" n="R09">四十二反胃</ab>
+<ab xml:id="c087R10" type="column" n="R10">반위음식머근젹마다토ᄒᆞᄂᆞᆫ증이니陰陽湯의老牛</ab>
+<pb n="088" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126867"/>
+<ab xml:id="c088R01" type="column" n="R01">涎乙二匙만드려머그라杏灰말ᄂᆞᆫ醋의지아석그머</ab>
+<ab xml:id="c088R02" type="column" n="R02">그라潤石과同便乙飲ᄒᆞ라</ab>
+<ab xml:id="c088R03" type="column" n="R03">四十三消渴</ab>
+<ab xml:id="c088R04" type="column" n="R04">쇼갈증의ᄂᆞᆫ水乙無數히먹ᄂᆞᆫ증이니木通달혀머그</ab>
+<ab xml:id="c088R05" type="column" n="R05">라田螺汁乙<hi rend="small">이</hi>우흠머그라甘瓜乙구어드려머그라天</ab>
+<ab xml:id="c088R06" type="column" n="R06">花粉乙粥水의프러머그라麥蘭乙드려머그라셩</ab>
+<ab xml:id="c088R07" type="column" n="R07">강탕冷水의<hi rend="small">즙</hi>달혀<hi rend="small">乙</hi>머그라五味子乙ᄉᆡᆼ슉머음</ab>
+<ab xml:id="c088R08" type="column" n="R08">의和ᄒᆞ여머그라</ab>
+<ab xml:id="c088R09" type="column" n="R09">四十四浮腫</ab>
+<ab xml:id="c088R10" type="column" n="R10">부탕부증이ᄂᆞᆫ슌식부증의ᄂᆞᆫ雞糞ᄒᆞᆫ되밧의붓</ab>
+<pb n="089" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126868"/>
+<ab xml:id="c089R01" type="column" n="R01">가물의드려머그라○桑白皮과날콩잠솟乙ᄒᆞᆫ듸드</ab>
+<ab xml:id="c089R02" type="column" n="R02">려머그라</ab>
+<ab xml:id="c089R03" type="column" n="R03">슈부증은붕오솟비쳐벌너고물리서도설너</ab>
+<ab xml:id="c089R04" type="column" n="R04">ᄂᆞᆫ거시니두부솟물의소곰二升녀혀못쳐드려</ab>
+<ab xml:id="c089R05" type="column" n="R05">浴之綿花피乙炙ᄒᆞ浸之</ab>
+<ab xml:id="c089R06" type="column" n="R06">면부증의ᄂᆞᆫ好酒乙醉토록飲之五倍子<hi rend="small">별나무｜열믜</hi>作</ab>
+<ab xml:id="c089R07" type="column" n="R07">末ᄒᆞ여미음<hi rend="small">의</hi>녀코外셔라렬혀乙드려洗之</ab>
+<ab xml:id="c089R08" type="column" n="R08">ᄒᆞ고被乙덥게ᄒᆞ라</ab>
+<ab xml:id="c089R09" type="column" n="R09">手足부증의ᄂᆞᆫ馬糞에새잘서녀허섭질ᄒᆞ라</ab>
+<ab xml:id="c089R10" type="column" n="R10">白馬이尤好也</ab>
+<pb n="090" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126869"/>
+<ab xml:id="c090R01" type="column" n="R01">제부증의ᄂᆞᆫ동의원라슈모미괴외삿니니살문</ab>
+<ab xml:id="c090R02" type="column" n="R02">모乙쥐고眞油五合乙거冷ᄒᆞ여머그면ᄒᆞ루ᄒᆞ고차</ab>
+<ab xml:id="c090R03" type="column" n="R03">냉浴셩즉탕乙되셔쓸엿듯가머그면ᄒᆞ로乙그칠</ab>
+<ab xml:id="c090R04" type="column" n="R04">거시니집무희乙쌀다구물의피浴셥녀혀粥쑤어</ab>
+<ab xml:id="c090R05" type="column" n="R05">먹거든물허박솟쥐쳐머그라馬肉三長把ᄒᆞ라</ab>
+<ab xml:id="c090R06" type="column" n="R06">四十五黃疸　經曰濕症熱以黃疸云不汗小黃疸</ab>
+<ab xml:id="c090R07" type="column" n="R07">利當小便云不利以益生黃</ab>
+<ab xml:id="c090R08" type="column" n="R08">黃疸病의ᄂᆞᆫ木米粥木果乙長服ᄒᆞ라禁忌밀</ab>
+<ab xml:id="c090R09" type="column" n="R09">모도흠飲食乙長服ᄒᆞ라○鮒魚腫의五味子和</ab>
+<ab xml:id="c090R10" type="column" n="R10">ᄒᆞ여머그라　牛雜症云머그며　牛目乙食ᄒᆞ먹으라</ab>
+<pb n="091" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126870"/>
+<ab xml:id="c091R01" type="column" n="R01">綿花種乙고와피붓가作末ᄒᆞ여木米粥水의和服</ab>
+<ab xml:id="c091R02" type="column" n="R02">ᄒᆞ라유용이혀乙머그라잘뢰탕乙머그라麴麥</ab>
+<ab xml:id="c091R03" type="column" n="R03">乙灸와冷水의和飲ᄒᆞ며살아거온沐浴ᄒᆞ물乙</ab>
+<ab xml:id="c091R04" type="column" n="R04">마ᄂᆞᆫ못乙석고</ab>
+<ab xml:id="c091R05" type="column" n="R05">四十六婦人</ab>
+<ab xml:id="c091R06" type="column" n="R06">婦人交腸은小便의大便이섯거가ᄂᆞᆫ병이니볏묵</ab>
+<ab xml:id="c091R07" type="column" n="R07">동을燒之和酒飲之</ab>
+<ab xml:id="c091R08" type="column" n="R08">婦人이無子息ᄒᆞ거든黃雄狗乙잡아가솟과內장</ab>
+<ab xml:id="c091R09" type="column" n="R09">乙바리고붕오세손가고고리乙쥭물녀조흘갓</ab>
+<ab xml:id="c091R10" type="column" n="R10">치밀드려ᄎᆞᆫ님灸三升밤쥐의고라曲子녀혀지</ab>
+<pb n="092" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126871"/>
+<ab xml:id="c092R01" type="column" n="R01">ᄒᆞᆫ물물의술乙머져二七日다지니거든날로두고</ab>
+<ab xml:id="c092R02" type="column" n="R02">다머그면子息보ᄂᆞ니라</ab>
+<ab xml:id="c092R03" type="column" n="R03">胎重ᄒᆞ여落胎ᄒᆞᆯ듯ᄒᆞ면젼무乙드려먹고鯉魚烹</ab>
+<ab xml:id="c092R04" type="column" n="R04">服ᄒᆞ라○大棗灸와作末ᄒᆞ여和酒ᄒᆞ고소곰녀혀</ab>
+<ab xml:id="c092R05" type="column" n="R05">머그라붉근팟乙물의지아비곰의매그라</ab>
+<ab xml:id="c092R06" type="column" n="R06">胎가솟의운근거든과별치乙드려머그라기우리粥</ab>
+<ab xml:id="c092R07" type="column" n="R07">머그라　○ᄒᆡᄒᆡ일ᄂᆞᆫ듸되흐르거든춥비남지</ab>
+<ab xml:id="c092R08" type="column" n="R08">ᄂᆞ겁질이드려머그라○木米粥乙長服ᄒᆞ라</ab>
+<ab xml:id="c092R09" type="column" n="R09">産後의면열ᄒᆞ거든紅花과丹木과蘇葉과益</ab>
+<ab xml:id="c092R10" type="column" n="R10">母草乙드려머그라○가물치도드려머그라</ab>
+<pb n="093" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126872"/>
+<ab xml:id="c093R01" type="column" n="R01">解産ᄒᆞᆯ제橫産逆産되거든몬져난手足과밧乙針</ab>
+<ab xml:id="c093R02" type="column" n="R02">ᄒᆞ고소곰乙針구머무쳐소와녀ᄒᆞ라牛糞더위</ab>
+<ab xml:id="c093R03" type="column" n="R03">어배배창물게져붓쳐라伏龍肝和飲ᄒᆞ라</ab>
+<ab xml:id="c093R04" type="column" n="R04">後産더듸거든白土과지아삼이나녀흐려삼키라</ab>
+<ab xml:id="c093R05" type="column" n="R05">과별치乙生으로머그라○제별치俗호못골묵</ab>
+<ab xml:id="c093R06" type="column" n="R06">굼게물녀吐ᄒᆞ라皮麻子을새발바당의붓쳐라</ab>
+<ab xml:id="c093R07" type="column" n="R07">菜羹쌀싸고물乙머그라밋술아재三介乙녀코侍</ab>
+<ab xml:id="c093R08" type="column" n="R08">어머그라○逆産의ᄂᆞᆫ胎脚胎足掌以鹽塗之</ab>
+<ab xml:id="c093R09" type="column" n="R09">産母腹上의又以鹽塗之又方橫産逆産動胎</ab>
+<ab xml:id="c093R10" type="column" n="R10">治安胎飮一貼○되못다나세몽이의일너ᄒᆞᆯ</ab>
+<pb n="094" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126873"/>
+<ab xml:id="c094R01" type="column" n="R01">兒枕痛이니杏子을물의말와淸酒의담가골</ab>
+<ab xml:id="c094R02" type="column" n="R02">을머그라　○解産後의거츰엿거든잇ᄂᆞᆫ듸못ᄒᆞ</ab>
+<ab xml:id="c094R03" type="column" n="R03">다오래ᄒᆞᆫ증이니童便과淸酒乙半석ᄒᆞ여섯어</ab>
+<ab xml:id="c094R04" type="column" n="R04">먹으면惡血이날니라　○解産ᄒᆞ다가음텽이</ab>
+<ab xml:id="c094R05" type="column" n="R05">나거든미음아래쳥골새고름拾가노되乙三七壯</ab>
+<ab xml:id="c094R06" type="column" n="R06">灸라眞油乙아뢰그릇에담고고겁乙陰門의近ᄒᆞ여</ab>
+<ab xml:id="c094R07" type="column" n="R07">그궁거실乙녀혀大되암ᄒᆞ라</ab>
+<ab xml:id="c094R08" type="column" n="R08">産母혼미ᄒᆞ며空言ᄒᆞ거든益母草乙童便의</ab>
+<ab xml:id="c094R09" type="column" n="R09">달혀雞卵白子의프러머그라　○면열ᄒᆞ</ab>
+<ab xml:id="c094R10" type="column" n="R10">고답々ᄒᆞ거든가물치물드려술乙머그면즉효라</ab>
+<pb n="095" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126874"/>
+<ab xml:id="c095R01" type="column" n="R01">解産後아를못ᄒᆞ거든白班乙물의녹여손머</ab>
+<ab xml:id="c095R02" type="column" n="R02">그라　血피되여살거든柳寄生乙<hi rend="small">버드나무｜겨우ᄉᆞ리</hi></ab>
+<ab xml:id="c095R03" type="column" n="R03">드려먹으라젼미乙<hi rend="small">무에｜손이</hi>다려머그라고로되七介</ab>
+<ab xml:id="c095R04" type="column" n="R04">乙잡아거구와먹ᄂᆞᆫ법은도로혀머리올머</ab>
+<ab xml:id="c095R05" type="column" n="R05">히고腰不直붓가作末ᄒᆞ여溫酒和服ᄒᆞ라</ab>
+<ab xml:id="c095R06" type="column" n="R06">産後發熱의ᄂᆞᆫ醋乙데워먹고發汗ᄒᆞ라</ab>
+<ab xml:id="c095R07" type="column" n="R07">病이重ᄒᆞ여面의上氣오고譫語ᄒᆞ며人事모르</ab>
+<ab xml:id="c095R08" type="column" n="R08">거든冷水乙입의물러病人의面의뿜고溫酒</ab>
+<ab xml:id="c095R09" type="column" n="R09">乙머겨發汗ᄒᆞ라그려도효험업고죽게되거든冷</ab>
+<ab xml:id="c095R10" type="column" n="R10">水乙골껏먹이면或살니고人라ᄒᆞ니라</ab>
+<pb n="096" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126875"/>
+<ab xml:id="c096R01" type="column" n="R01">産後腹痛ᄒᆞ거든醋의石魚乙말려구을乙머그라</ab>
+<ab xml:id="c096R02" type="column" n="R02">燒酒飲之</ab>
+<ab xml:id="c096R03" type="column" n="R03">産後外風ᄒᆞ여부리잇거든濁酒의蜜乙ᄐᆞ지알ᄡᆞ</ab>
+<ab xml:id="c096R04" type="column" n="R04">쳐녀코白班乙두돈쥐만되녀혀불게되도록드려</ab>
+<ab xml:id="c096R05" type="column" n="R05">猪胆프러머그라</ab>
+<ab xml:id="c096R06" type="column" n="R06">産後腰痛ᄒᆞ거든益母草乙즙디어醋의지아뎌</ab>
+<ab xml:id="c096R07" type="column" n="R07">워당쳐의붓치고葛根乙즙디어미음무쳐라</ab>
+<ab xml:id="c096R08" type="column" n="R08">産後服生鮮忌毋　産後井花一盞乙날</ab>
+<ab xml:id="c096R09" type="column" n="R09">淸和飲　産月滿ᄒᆞ면蒼朮作末ᄒᆞ고藥艾</ab>
+<ab xml:id="c096R10" type="column" n="R10">와益母草乙水煎作酒産後飲之則無腹痛</ab>
+<pb n="097" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126876"/>
+<ab xml:id="c097R01" type="column" n="R01">死胎不産의ᄂᆞᆫ鹿角燒爲末溫水呑下</ab>
+<ab xml:id="c097R02" type="column" n="R02">四十七乳</ab>
+<ab xml:id="c097R03" type="column" n="R03">乳아괴者나거든양<hi rend="small">저</hi>이열乙니어뎨주알대솟</ab>
+<ab xml:id="c097R04" type="column" n="R04">의심지의발나穴處의灸ᄒᆞ라</ab>
+<ab xml:id="c097R05" type="column" n="R05">乳汁이젹거든소곰덩<hi rend="small">문들｜미라</hi>乙참내구어머그라</ab>
+<ab xml:id="c097R06" type="column" n="R06">木通을달혀머그라　아욱나물국을長</ab>
+<ab xml:id="c097R07" type="column" n="R07">服ᄒᆞ라　猪油乙데워溫酒和服ᄒᆞ고도즉을</ab>
+<ab xml:id="c097R08" type="column" n="R08">즙ᄒᆞ머그라　乳痛ᄒᆞ거든조몽셩이나괴</ab>
+<ab xml:id="c097R09" type="column" n="R09">괭이나<hi rend="small">밧종｜ᄆᆞ이</hi>즙디어초의말라머겨라</ab>
+<ab xml:id="c097R10" type="column" n="R10">馬糞乙초의지아데워무쳐라　眞墨가라</ab>
+<pb n="098" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126877"/>
+<ab xml:id="c098R01" type="column" n="R01">말르라鮒魚乙붓치라</ab>
+<ab xml:id="c098R02" type="column" n="R02">乳腫의ᄂᆞᆫ燒鷄肝燒砒髮燒菉豆末俱爲細</ab>
+<ab xml:id="c098R03" type="column" n="R03">末後鷄黃子共塩同和付之</ab>
+<ab xml:id="c098R04" type="column" n="R04">乳腫이破ᄒᆞᆫ후의아물지아니ᄒᆞ고漸々傷ᄒᆞ</ab>
+<ab xml:id="c098R05" type="column" n="R05">거든五物膏乙말르라松津及蜜及白班及잣</ab>
+<ab xml:id="c098R06" type="column" n="R06">과眞油의녹인거시라머나어울즙디어眞油</ab>
+<ab xml:id="c098R07" type="column" n="R07">ᄒᆞ라바르라</ab>
+<ab xml:id="c098R08" type="column" n="R08">四十八小兒</ab>
+<ab xml:id="c098R09" type="column" n="R09">小兒驚風의有四ᄒᆞ니알다가雞犬聲의놀나</ab>
+<ab xml:id="c098R10" type="column" n="R10">니ᄂᆞᆫ거슨急驚風이오맛ᄒᆞ다가니ᄂᆞᆫ거슨慢驚</ab>
+<pb n="099" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126878"/>
+<ab xml:id="c099R01" type="column" n="R01">風이오瘧疾의경풍되ᄂᆞᆫ거슨회학걉증<hi rend="small">이</hi>오</ab>
+<ab xml:id="c099R02" type="column" n="R02">驚風이확실되ᄂᆞᆫ거슨急히人中과간人을살<hi rend="small">人</hi></ab>
+<ab xml:id="c099R03" type="column" n="R03">구고百會몸신뎡乙쥐여火도로록強ᄒᆞ라淸</ab>
+<ab xml:id="c099R04" type="column" n="R04">心丸乙흘녀나童便의가라입의녀흐라</ab>
+<ab xml:id="c099R05" type="column" n="R05">卒驚의九竅出血病人不知之際水花噴面</ab>
+<ab xml:id="c099R06" type="column" n="R06">胎毒의ᄂᆞᆫ무쇠말동乙白班과ᄒᆞᆫ듸살와기릇의</ab>
+<ab xml:id="c099R07" type="column" n="R07">ᄯᅥ라먹거라</ab>
+<ab xml:id="c099R08" type="column" n="R08">입의돌솟나거든손가락의마리털녀ᄂᆞᆫ明</ab>
+<ab xml:id="c099R09" type="column" n="R09">細ᄒᆞᆫ거시나아입의녀허셩어셔ᄡᅳ고衛婦의</ab>
+<ab xml:id="c099R10" type="column" n="R10">츔내여바르라眞油의白班乙和ᄒᆞ여녀흐라</ab>
+<pb n="100" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126879"/>
+<ab xml:id="c100R01" type="column" n="R01">혓바ᄂᆞᆯ이셩ᄒᆞ거든眞油乙灌之飲之白班末擦之</ab>
+<ab xml:id="c100R02" type="column" n="R02">졋게오거든향가로라地龍糞乙粥水의프러머그라</ab>
+<ab xml:id="c100R03" type="column" n="R03">역신ᄒᆞ아가눈이멀변나거든黃丹과명분乙쥐셩</ab>
+<ab xml:id="c100R04" type="column" n="R04">게부러녀흐라左眼의잇거든左耳의불고右眼의</ab>
+<ab xml:id="c100R05" type="column" n="R05">잇거든右耳의불나　火丹발거든은뎌염리</ab>
+<ab xml:id="c100R06" type="column" n="R06">乙汁디어바르라　묵혀비겨을바르라</ab>
+<ab xml:id="c100R07" type="column" n="R07">火丹時腹入腹則死兒大哭治害處針之胡椒末水</ab>
+<ab xml:id="c100R08" type="column" n="R08">餅付之其上水塗之</ab>
+<ab xml:id="c100R09" type="column" n="R09">졋잘놀거든말기을쌀와粥水의프러長服</ab>
+<ab xml:id="c100R10" type="column" n="R10">물설사붓거든쥭秫乙솟ᄒᆞ쥐乙人中白과<hi rend="small">오줌쌍｜즙이라</hi></ab>
+<pb n="101" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126880"/>
+<ab xml:id="c101R01" type="column" n="R01">날淸의ᄂᆞᆫ라油紙의발나붓치라</ab>
+<ab xml:id="c101R02" type="column" n="R02">四十九癆瘵　腹中有虫惱人至死之後傳於種類</ab>
+<ab xml:id="c101R03" type="column" n="R03">殺害差等其痛晝則稍歇夜則流汗煩煩</ab>
+<ab xml:id="c101R04" type="column" n="R04">或見便血患癆者喘息咳疾至於死</ab>
+<ab xml:id="c101R05" type="column" n="R05">則前期十日吐血吐血之後難治暮年或八月</ab>
+<ab xml:id="c101R06" type="column" n="R06">九月而死又曰傷腎以失音失音以難治</ab>
+<ab xml:id="c101R07" type="column" n="R07">처음疾은지텹ᄒᆞᆫ긋업시全身이아프며나지면</ab>
+<ab xml:id="c101R08" type="column" n="R08">輕ᄒᆞ고밤이면虛汗나고夢이면거ᄒᆞ고或夢의</ab>
+<ab xml:id="c101R09" type="column" n="R09">증도뵈이며呼吸이젼츄ᄒᆞ고白痰바트며累月</ab>
+<ab xml:id="c101R10" type="column" n="R10">되야츄셥되며죽어셔거나吐血ᄒᆞ거든죽ᄂᆞᆫ거시니</ab>
+<pb n="102" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126881"/>
+<ab xml:id="c102R01" type="column" n="R01">목이쉬이며血吐ᄒᆞᆫ후의ᄂᆞᆫ不過十日의죽ᄂᆞ니라</ab>
+<ab xml:id="c102R02" type="column" n="R02">五十五勞七傷　五勞者五臟之勞五臟者心肝肺脾</ab>
+<ab xml:id="c102R03" type="column" n="R03">腎七傷者七情之傷七情者憂怒思慮悲驚恐</ab>
+<ab xml:id="c102R04" type="column" n="R04">或曰喜怒憂思悲驚恐或曰喜怒哀懼惡愛慾</ab>
+<ab xml:id="c102R05" type="column" n="R05">五勞七傷病이아지텹ᄒᆞ여아픈곳업서곤비ᄒᆞ고날로</ab>
+<ab xml:id="c102R06" type="column" n="R06">점々되ᄒᆞ여가ᄂᆞᆫ病이니황문穴과거궐穴을灸라ᄉᆡᆼ</ab>
+<ab xml:id="c102R07" type="column" n="R07">듀乙술의려먹고달혀도먹고丸지어도먹으라날</ab>
+<ab xml:id="c102R08" type="column" n="R08">地黃즙과오갈피술乙머그라戊戌酒乙머그라</ab>
+<ab xml:id="c102R09" type="column" n="R09">人油<hi rend="small">乳</hi>二合乙淸酒半盞의녀혀ᄒᆞᆫ소곰드려空心머그라</ab>
+<ab xml:id="c102R10" type="column" n="R10">五十一虛勞</ab>
+<pb n="103" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126882"/>
+<ab xml:id="c103R01" type="column" n="R01">虛勞증은五臟의혈이虛ᄒᆞ여밤마虛汗나고숨이</ab>
+<ab xml:id="c103R02" type="column" n="R02">을흔이ᄒᆞ고久則漸々여위고긔력고되오곳도ᄂᆞ며</ab>
+<ab xml:id="c103R03" type="column" n="R03">或흘린오줌도누며앙경도알흐며ᄒᆞᄂᆞᆫ病이니고황</ab>
+<ab xml:id="c103R04" type="column" n="R04">穴과거궐穴乙灸라ᄎᆞ님솟을半날半熟ᄒᆞ여가라</ab>
+<ab xml:id="c103R05" type="column" n="R05">粥쑤어和淸ᄒᆞ여食前마도머그라他藥은七傷증과갓치ᄒᆞ라</ab>
+<ab xml:id="c103R06" type="column" n="R06">五十二陰虛火動</ab>
+<ab xml:id="c103R07" type="column" n="R07">陰虛火動은벌열ᄒᆞ며몸이곤ᄒᆞ여잠들면逃汗</ab>
+<ab xml:id="c103R08" type="column" n="R08">나고기츰잇고긔쳐도되부거담밧고飲食못먹고졈</ab>
+<ab xml:id="c103R09" type="column" n="R09">々여위여가ᄂᆞᆫ病이니자음강화탕을먹으라人ᄀᆞ</ab>
+<ab xml:id="c103R10" type="column" n="R10">와甘草를各乙七分식드려머그라</ab>
+<pb n="104" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126883"/>
+<ab xml:id="c104R01" type="column" n="R01">五十三夢泄</ab>
+<ab xml:id="c104R02" type="column" n="R02">夢泄은下焦의濕熱이盛ᄒᆞ여잠들면허말ᄒᆞ</ab>
+<ab xml:id="c104R03" type="column" n="R03">ᄂᆞᆫ증이니황문穴과삼음교穴乙七壯式灸라</ab>
+<ab xml:id="c104R04" type="column" n="R04">五十四陰陽易</ab>
+<ab xml:id="c104R05" type="column" n="R05">陰陽易症은染病이나傷寒이나쳐도히못ᄒᆞ</ab>
+<ab xml:id="c104R06" type="column" n="R06">여셔犯色ᄒᆞ고난病이니男曰陰易女陽易이라</ab>
+<ab xml:id="c104R07" type="column" n="R07">이病은熱이가슴의오르고당々ᄒᆞ여머리무거</ab>
+<ab xml:id="c104R08" type="column" n="R08">워긋지못ᄒᆞ고눈이불그며乙알으셔당뎡혀</ab>
+<ab xml:id="c104R09" type="column" n="R09">다드러설고手足힘줄이당혀여손을올고</ab>
+<ab xml:id="c104R10" type="column" n="R10">려쥐고죽ᄂᆞᆫ병이니急히청<hi rend="small">쳐</hi>녀의셔북도둑의</ab>
+<pb n="105" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126884"/>
+<ab xml:id="c105R01" type="column" n="R01">밋치나허북ᄃᆞ리진이어더불에살와溫水</ab>
+<ab xml:id="c105R02" type="column" n="R02">의타먹고열손톱과열발톱乙며혀合와作末</ab>
+<ab xml:id="c105R03" type="column" n="R03">ᄒᆞ여물의프머그라왕듸乙가늘게훌터속가랄</ab>
+<ab xml:id="c105R04" type="column" n="R04">려머그라女病의ᄂᆞᆫᄉᆞ나희셔북ᄃᆞ중의밋츨</ab>
+<ab xml:id="c105R05" type="column" n="R05">合와머그라</ab>
+<ab xml:id="c105R06" type="column" n="R06">五十五的呼</ab>
+<ab xml:id="c105R07" type="column" n="R07">呼疾은잠밧시灸々時ᄒᆞ고살ᄂᆞ병이니百會</ab>
+<ab xml:id="c105R08" type="column" n="R08">穴과손엄디가락쳣ᄆᆞ듸밧날七壯灸라등</ab>
+<ab xml:id="c105R09" type="column" n="R09">의되乙집흐면젼되이슬거시니그젼과웃되</ab>
+<ab xml:id="c105R10" type="column" n="R10">과싄되낭당힘줄밧과다솟곳을三七壯式</ab>
+<pb n="106" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126885"/>
+<ab xml:id="c106R01" type="column" n="R01">灸라上下左右乙ᄯᅩ제七壯式灸즉신희乙밤ᄒᆞ니</ab>
+<ab xml:id="c106R02" type="column" n="R02">三七壯되게灸라玉蓮乙갈아져도의셋식式三合</ab>
+<ab xml:id="c106R03" type="column" n="R03">만먹으라</ab>
+<ab xml:id="c106R04" type="column" n="R04">五十六瘧疾</ab>
+<ab xml:id="c106R05" type="column" n="R05">瘧疾알거든百會과디희乙七壯式灸라강장乙</ab>
+<ab xml:id="c106R06" type="column" n="R06">간히먹고쥬물乙마시라범의고긔乙머그라가물</ab>
+<ab xml:id="c106R07" type="column" n="R07">의灸되乙머그라鼠婦乙팟되의녀혀머그라菓</ab>
+<ab xml:id="c106R08" type="column" n="R08">乙다病人모르게ᄒᆞ라</ab>
+<ab xml:id="c106R09" type="column" n="R09">腹瘧되거든자라草根乙즙지어잔솔혈의붓</ab>
+<ab xml:id="c106R10" type="column" n="R10">치라ᄉᆞ리기롯녀여모드라냉물乙머그라馬血</ab>
+<pb n="107" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126886"/>
+<ab xml:id="c107R01" type="column" n="R01">乙머그라자라탕乙머그라</ab>
+<ab xml:id="c107R02" type="column" n="R02">五十七卒狂</ab>
+<ab xml:id="c107R03" type="column" n="R03">사름이卒然이미치거든누의쌀손종해乙合</ab>
+<ab xml:id="c107R04" type="column" n="R04">와和酒飲之伏龍肝乙作末ᄒᆞ여一匙式和水</ab>
+<ab xml:id="c107R05" type="column" n="R05">의上飮之사마귀안穴乙三七壯式灸라</ab>
+<ab xml:id="c107R06" type="column" n="R06">五十八癲癎</ab>
+<ab xml:id="c107R07" type="column" n="R07">癲癎은ᄒᆞᆫᄃᆞᆯ의ᄒᆞᆫ달몯살고種々달식ᄒᆞᄂᆞᆫ病</ab>
+<ab xml:id="c107R08" type="column" n="R08">이오간질은窒塞ᄒᆞ여痰이吐ᄒᆞᄂᆞᆫ病이니皆</ab>
+<ab xml:id="c107R09" type="column" n="R09">是風症이라百會穴과십뎡마디되라거쥐라</ab>
+<ab xml:id="c107R10" type="column" n="R10">풍디라양고라음고라百壯式灸라</ab>
+<pb n="108" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126887"/>
+<ab xml:id="c108R01" type="column" n="R01">五十九邪祟</ab>
+<ab xml:id="c108R02" type="column" n="R02">엄사중病의ᄂᆞᆫ심샷샹穴乙針ᄒᆞ고上下지인穴乙</ab>
+<ab xml:id="c108R03" type="column" n="R03">三七壯灸라蚕卵紙灰뎨乙合와和酒飲之螳蜋奇</ab>
+<ab xml:id="c108R04" type="column" n="R04"><hi rend="small">녀모름게밋줄｜그인머거라</hi>乙즙애먹이라쥐별궁<hi rend="small">ᄒᆞ야진｜과탕이</hi>乙合와</ab>
+<ab xml:id="c108R05" type="column" n="R05">和酒飲之도희作末ᄒᆞ예和酒飲之菓乙다속겨먹라</ab>
+<ab xml:id="c108R06" type="column" n="R06">六十轉筋</ab>
+<ab xml:id="c108R07" type="column" n="R07">轉筋의힘쥬리곳디어도리ᄂᆞᆫ病이니뎌의힘줄</ab>
+<ab xml:id="c108R08" type="column" n="R08">이도리여거든발바당의眞油乙ᄒᆞ라거매로고불</ab>
+<ab xml:id="c108R09" type="column" n="R09">乙倒혀라안편힘줄이여든밧편복숭아치를</ab>
+<ab xml:id="c108R10" type="column" n="R10">灸고밧편이여든안편복숭아치를灸라각七壯</ab>
+<pb n="109" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126888"/>
+<ab xml:id="c109R01" type="column" n="R01">式灸라아모듸힘줄이라도밧송이乙作末ᄒᆞ</ab>
+<ab xml:id="c109R02" type="column" n="R02">여淸蜜ᄐᆞ라當處의붓치라</ab>
+<ab xml:id="c109R03" type="column" n="R03">만신뎐근의ᄂᆞᆫ발바당의기릇발나물쥐여며비곰</ab>
+<ab xml:id="c109R04" type="column" n="R04">의무겁灸라ᄒᆞ</ab>
+<ab xml:id="c109R05" type="column" n="R05">六十一瘀血</ab>
+<ab xml:id="c109R06" type="column" n="R06">디샹ᄒᆞ야어혈지거든卽時冷水一椀乙먹이라童</ab>
+<ab xml:id="c109R07" type="column" n="R07">便乙ᄯᅩᄒᆞ먹고지룡乙<hi rend="small">북가</hi>作末ᄒᆞ야燒酒의프</ab>
+<ab xml:id="c109R08" type="column" n="R08">러취토록머그라</ab>
+<ab xml:id="c109R09" type="column" n="R09">다흔곳을알거든소곳티슈리乙즙디어데워답</ab>
+<ab xml:id="c109R10" type="column" n="R10">쳐의붓쳐라　雞卵黃子醋의지아머그라</ab>
+<pb n="110" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126889"/>
+<ab xml:id="c110R01" type="column" n="R01">六十二打撲傷</ab>
+<ab xml:id="c110R02" type="column" n="R02">며마자샹ᄒᆞ거나落傷ᄒᆞ거나샹ᄒᆞᆫ곳지퍼지고속이</ab>
+<ab xml:id="c110R03" type="column" n="R03">음결ᄒᆞ여알거나ᄒᆞ거든붓고볏덤乙거<hi rend="small">々</hi>머쌀와</ab>
+<ab xml:id="c110R04" type="column" n="R04">졍환술의프라당쳐의ᄉᆞ펴라</ab>
+<ab xml:id="c110R05" type="column" n="R05">六十三筋斷骨折</ab>
+<ab xml:id="c110R06" type="column" n="R06">힘줄이끈혀지거나다ᄲᅧ부러지거나ᄒᆞ거든날薑</ab>
+<ab xml:id="c110R07" type="column" n="R07">地乙汁녀야和酒飲之무르세乙묵가作末ᄒᆞ야和酒</ab>
+<ab xml:id="c110R08" type="column" n="R08">飲之여약이ᄂᆞᆫ힘줄닛ᄊᆞ이라신골乙무게닐</ab>
+<ab xml:id="c110R09" type="column" n="R09">와초의담가다가머그라</ab>
+<ab xml:id="c110R10" type="column" n="R10">頭骨이바아디거든팟쌀이乙즙지어난酒의지아</ab>
+<pb n="111" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126890"/>
+<ab xml:id="c111R01" type="column" n="R01">ᄉᆞ펴라　遠骨ᄒᆞ거든다려어제자이벗고</ab>
+<ab xml:id="c111R02" type="column" n="R02">柳皮乙훔쳐매여고쳐어그러지ᄃᆞ아니게ᄒᆞ라</ab>
+<ab xml:id="c111R03" type="column" n="R03">六十四金創傷</ab>
+<ab xml:id="c111R04" type="column" n="R04">날창기의샹ᄒᆞ여배아지나거든기름乙발나들</ab>
+<ab xml:id="c111R05" type="column" n="R05">이고桑皮로호아매고百日을나飲食乙만히먹</ab>
+<ab xml:id="c111R06" type="column" n="R06">디말나비아리順이든디아니ᄒᆞ거든찬물을병</ab>
+<ab xml:id="c111R07" type="column" n="R07">이모르게등의ᄭᅵ언져라　手足이겁혀ᄲᅧᄲᅧ니</ab>
+<ab xml:id="c111R08" type="column" n="R08">거든마른갈놀무치고새낫고지로ᄉᆞ펴라</ab>
+<ab xml:id="c111R09" type="column" n="R09">장거의혈맥이샹ᄒᆞ여피乙금치못ᄒᆞ거든셕</ab>
+<ab xml:id="c111R10" type="column" n="R10">회갈놀ᄉᆞ펴라　樑上塵乙무쳐라</ab>
+<pb n="112" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126891"/>
+<ab xml:id="c112R01" type="column" n="R01">杖創의ᄂᆞᆫ童便乙和酒飲之ᄒᆞ고鳳仙花与根葉</ab>
+<ab xml:id="c112R02" type="column" n="R02">搗取塗之　烟傷의ᄂᆞᆫ댓무우汁乙먹으라</ab>
+<ab xml:id="c112R03" type="column" n="R03">六十五諸刺傷</ab>
+<ab xml:id="c112R04" type="column" n="R04">가시박혀ᄲᅥ디지못ᄒᆞ거든雞足掌皮乙벗겨當處</ab>
+<ab xml:id="c112R05" type="column" n="R05">의붓쳐라절로흐르든松津乙붓쳐라머리셔乙</ab>
+<ab xml:id="c112R06" type="column" n="R06">말르라헌겁질의셰쥬빗을즙<hi rend="small">지며</hi>붓쳐라</ab>
+<ab xml:id="c112R07" type="column" n="R07">綿花씨乙짓부쳐라</ab>
+<ab xml:id="c112R08" type="column" n="R08">六十六火爛</ab>
+<ab xml:id="c112R09" type="column" n="R09">물의나더운나물의데거든醋澤乙무쳐라머구</ab>
+<ab xml:id="c112R10" type="column" n="R10">소깟장乙벗도라牛糞乙ᄉᆞ펴라淸蜜乙바르라</ab>
+<pb n="113" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126892"/>
+<ab xml:id="c113R01" type="column" n="R01">울콩이乙즙지어붓쳐라소곰乙ᄉᆞ펴라물의잇</ab>
+<ab xml:id="c113R02" type="column" n="R02">거든ᄉᆞ펴라火氣다나고겁히샹ᄒᆞᆫ곳디녀ᄉᆞ지못</ab>
+<ab xml:id="c113R03" type="column" n="R03">ᄒᆞ엿거든게즙기<hi rend="small">름</hi>乙말르라</ab>
+<ab xml:id="c113R04" type="column" n="R04">六十七自縊</ab>
+<ab xml:id="c113R05" type="column" n="R05">목미여달녀죽고ᄉᆞ몸은쳑々이며거슨글너긔</ab>
+<ab xml:id="c113R06" type="column" n="R06">이고가슴을만져다ᄉᆞᆺ긔이시면살초거시</ab>
+<ab xml:id="c113R07" type="column" n="R07">니몸오슬벗기고의묵솟황문乙가라막고一人</ab>
+<ab xml:id="c113R08" type="column" n="R08">은멀리밋치안고누밧고억긔乙벌녀머리털乙</ab>
+<ab xml:id="c113R09" type="column" n="R09">풀쳐좃아ᄂᆞ리고어러ᄉᆞ람은팔다리乙주무</ab>
+<ab xml:id="c113R10" type="column" n="R10">으며가슴乙손바당으로붓붓며뎌통을兩耳</ab>
+<pb n="114" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126893"/>
+<ab xml:id="c114R01" type="column" n="R01">孔乙불며雞冠血乙녀허입의흘녀느흐면되리</ab>
+<ab xml:id="c114R02" type="column" n="R02">할거시니鼻孔의조희실녀허ᄒᆞ치움시켜라</ab>
+<ab xml:id="c114R03" type="column" n="R03">된거술살로며희져말고손을주물너</ab>
+<ab xml:id="c114R04" type="column" n="R04">六十八溺水死</ab>
+<ab xml:id="c114R05" type="column" n="R05">물에ᄲᅡ뎌죽어물乙밋쳐게오디못ᄒᆞ엿거든</ab>
+<ab xml:id="c114R06" type="column" n="R06">숀조뒤영<hi rend="small">뎌</hi>어물乙다吐ᄒᆞᆫ後의데운피의붓</ab>
+<ab xml:id="c114R07" type="column" n="R07">고明骨의우백션乙無數이ᄒᆞ며올희피乙입</ab>
+<ab xml:id="c114R08" type="column" n="R08">의흘녀ᄂᆞ코蘇合丸날무汁의가라머그라千湯母</ab>
+<ab xml:id="c114R09" type="column" n="R09">入井死의ᄂᆞᆫ以井水噴面以塩湯浸手足洗頭後</ab>
+<ab xml:id="c114R10" type="column" n="R10">의石硫黃乙作末ᄒᆞ여冷水의ᄐᆞ라</ab>
+<pb n="115" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126894"/>
+<ab xml:id="c115R01" type="column" n="R01">六十九凍死</ab>
+<ab xml:id="c115R02" type="column" n="R02">어러주근사름이온몸이나氣脉이잇거든더</ab>
+<ab xml:id="c115R03" type="column" n="R03">온쥐乙잘녀비쳐가슴이허거지ᄂᆞᆫ가식거</ab>
+<ab xml:id="c115R04" type="column" n="R04">든곳쳐累次ᄒᆞ면회리할거시니회리ᄒᆞ거</ab>
+<ab xml:id="c115R05" type="column" n="R05">든溫粥水나溫酒의나입의여주어소시토록</ab>
+<ab xml:id="c115R06" type="column" n="R06">붓되죽게ᄒᆞ되불을쬐거나더온튀득</ab>
+<ab xml:id="c115R07" type="column" n="R07">어셔것부더녹으면죽ᄂᆞ니라</ab>
+<ab xml:id="c115R08" type="column" n="R08">七十窒塞</ab>
+<ab xml:id="c115R09" type="column" n="R09">사름이急히덜셕ᄒᆞ거든百會穴과湧使과人</ab>
+<ab xml:id="c115R10" type="column" n="R10">中과承漿과合曲과太衝乙針ᄒᆞ고童便의眞油</ab>
+<pb n="116" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126895"/>
+<ab xml:id="c116R01" type="column" n="R01">과薑汁을和ᄒᆞ여입의부흐라　비곰외牛</ab>
+<ab xml:id="c116R02" type="column" n="R02">角灸百壯灸라童便을머그라무주汁乙거그</ab>
+<ab xml:id="c116R03" type="column" n="R03">라伍궁게심지녀혀조희움져리라ᄌᆞ츰못ᄒᆞ면</ab>
+<ab xml:id="c116R04" type="column" n="R04">죽ᄂᆞ니라</ab>
+<ab xml:id="c116R05" type="column" n="R05">七十一中惡</ab>
+<ab xml:id="c116R06" type="column" n="R06">어두운밧의뒤깐의나빈집의나갓다가덜셕</ab>
+<ab xml:id="c116R07" type="column" n="R07">ᄒᆞ면面色이靑ᄒᆞ고口鼻의셔血流ᄒᆞ거든急</ab>
+<ab xml:id="c116R08" type="column" n="R08">조희실올고혀大취암서쳐라못ᄒᆞ면죽ᄂᆞ니라</ab>
+<ab xml:id="c116R09" type="column" n="R09">生무汁이나溫酒나입의부으라童便의蘇合</ab>
+<ab xml:id="c116R10" type="column" n="R10">丸가라먹이라셔부든衣服乙合와白沸湯의和</ab>
+<pb n="117" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126896"/>
+<ab xml:id="c117R01" type="column" n="R01">飲ᄒᆞ라붓쳐香乙口鼻의부으라</ab>
+<ab xml:id="c117R02" type="column" n="R02">七十二夢壓</ab>
+<ab xml:id="c117R03" type="column" n="R03">ᄉᆞ름이ᄌᆞ다가슴져여긔이닐어窒塞ᄒᆞ거든</ab>
+<ab xml:id="c117R04" type="column" n="R04">가슴우희언친술을가만이나려노코자리乙</ab>
+<ab xml:id="c117R05" type="column" n="R05">슴가은게ᄒᆞ여고가만의불녀셰우며불혓거</ab>
+<ab xml:id="c117R06" type="column" n="R06">든ᄭᅳ지말고혀지아녓거든혀지말고급히총</ab>
+<ab xml:id="c117R07" type="column" n="R07">희실을고혀녀혀ᄌᆞ치암시겨라兩便耳孔</ab>
+<ab xml:id="c117R08" type="column" n="R08">乙되궁으로불며蘇合丸강즙가라입의부</ab>
+<ab xml:id="c117R09" type="column" n="R09">치라蘇合丸업거든무汁ᄲᅧ붓치라</ab>
+<ab xml:id="c117R10" type="column" n="R10">七十三行房暴死</ab>
+<pb n="118" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126897"/>
+<ab xml:id="c118R01" type="column" n="R01">行房ᄒᆞ다가덜셕ᄒᆞ거든冷水맛쳐俗고입의부</ab>
+<ab xml:id="c118R02" type="column" n="R02">으라비곰의牛角灸ᄒᆞ며밧식거각밧편발츰</ab>
+<ab xml:id="c118R03" type="column" n="R03">乙온乙七壯灸라</ab>
+<ab xml:id="c118R04" type="column" n="R04">七十四喉中骨梗</ab>
+<ab xml:id="c118R05" type="column" n="R05">고기먹다가목의가시걸녀나다아니ᄒᆞ거든무</ab>
+<ab xml:id="c118R06" type="column" n="R06">쳐<hi rend="small">넘</hi>즙乙살로머아쎤乙잡고녀흐혀솜져당쳐</ab>
+<ab xml:id="c118R07" type="column" n="R07">지녀거든그灸乙드리고효긔乙여러면ᄒᆞ라</ab>
+<ab xml:id="c118R08" type="column" n="R08">雞卵合와和水飲之지츰乙머그라그물을合와</ab>
+<ab xml:id="c118R09" type="column" n="R09">머그라보리나멀이나다믈쳐걸니거든鵝涎</ab>
+<ab xml:id="c118R10" type="column" n="R10">乙머그라　誤呑金錢炭末和粥長松鳥梅耳長也</ab>
+<pb n="119" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126898"/>
+<ab xml:id="c119R01" type="column" n="R01">七十五食毒藥毒</ab>
+<ab xml:id="c119R02" type="column" n="R02">飲食먹고飽腹ᄒᆞ여重ᄒᆞ거든쥬물乙머그라甘性</ab>
+<ab xml:id="c119R03" type="column" n="R03">나게독이나드려머그라　국슈먹고북의ᄂᆞᆫ</ab>
+<ab xml:id="c119R04" type="column" n="R04">싕무우乙머그라　杏仁乙드려머그라　구리초</ab>
+<ab xml:id="c119R05" type="column" n="R05">乙살혀乙드려셔그라　두부먹고飽腹ᄒᆞ거</ab>
+<ab xml:id="c119R06" type="column" n="R06">든香油쥬물乙머그라　싕무우汁乙머그라술</ab>
+<ab xml:id="c119R07" type="column" n="R07">을먹은즉죽ᄂᆞ니라</ab>
+<ab xml:id="c119R08" type="column" n="R08">燒酒머근毒의ᄂᆞᆫ곳을두어쳐만ᄒᆞ게ᄒᆞ고溫水</ab>
+<ab xml:id="c119R09" type="column" n="R09">로손乙식거며싱외乙즙디어汁내여입의부으</ab>
+<ab xml:id="c119R10" type="column" n="R10">라숙유汁乙飲之　飲食滯ᄒᆞ여ᄂᆞ려디</ab>
+<pb n="120" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126899"/>
+<ab xml:id="c120R01" type="column" n="R01">아니ᄒᆞ거든薺葉汁의雞卵黃子프러머그라</ab>
+<ab xml:id="c120R02" type="column" n="R02">날무汁을飲之ᄒᆞ고등ᄒᆞ두ᄒᆞ라</ab>
+<ab xml:id="c120R03" type="column" n="R03">牛肉이나馬肉이나절로죽은고기乙먹고毒이</ab>
+<ab xml:id="c120R04" type="column" n="R04">나거든黑太乙다려먹고蘇葉汁의雞卵黃子</ab>
+<ab xml:id="c120R05" type="column" n="R05">乙프러머그라부채汁乙머그라</ab>
+<ab xml:id="c120R06" type="column" n="R06">복셩젼머근독의ᄂᆞᆫ眞油人糞汁乙머그라</ab>
+<ab xml:id="c120R07" type="column" n="R07">비상먹고질셕ᄒᆞ거든즙물乙머그라眞油머그라</ab>
+<ab xml:id="c120R08" type="column" n="R08">黃土水乙머그라菉豆乙冷水의가라머그라</ab>
+<ab xml:id="c120R09" type="column" n="R09">셔솔먹고질셕ᄒᆞ거든좁쌀즙물乙머그라</ab>
+<ab xml:id="c120R10" type="column" n="R10">人糞乙머그라眞油乙머그<hi rend="small">면</hi>죽ᄂᆞ니라</ab>
+<pb n="121" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126900"/>
+<ab xml:id="c121R01" type="column" n="R01">七十六諸獸咬傷</ab>
+<ab xml:id="c121R02" type="column" n="R02">落馬傷生蘿蔔<hi rend="small">무무｜우</hi>種子生芋汁乙머그라</ab>
+<ab xml:id="c121R03" type="column" n="R03">곰의게나범의게나물녀샹ᄒᆞ거든밥을즙</ab>
+<ab xml:id="c121R04" type="column" n="R04">시며붓쳐라白班乙근늘쎠ᄒᆞ라　무도乙<hi rend="small">달여</hi>初</ab>
+<ab xml:id="c121R05" type="column" n="R05">당쳐의시스라眞油乙먹고말르라　날雞肉</ab>
+<ab xml:id="c121R06" type="column" n="R06">乙벌붓디라　淸酒乙醉토록長服ᄒᆞ라</ab>
+<ab xml:id="c121R07" type="column" n="R07">말게나머게나물녀샹ᄒᆞ거든當處卽허灸고馬</ab>
+<ab xml:id="c121R08" type="column" n="R08">糞이나人糞이나合와ᄉᆞ펴라　益母草乙</ab>
+<ab xml:id="c121R09" type="column" n="R09">醋의발니무쳐라　狂狗의게물니거든</ab>
+<ab xml:id="c121R10" type="column" n="R10">그개골乙니여바르라　杏仁즙디어붓쳐라</ab>
+<pb n="122" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126901"/>
+<ab xml:id="c122R01" type="column" n="R01">地龍의똥乙말르라붓쳐香乙머그라　범의ᄲᅧ乙</ab>
+<ab xml:id="c122R02" type="column" n="R02">가라가라和酒飲之ᄒᆞ고물닌궁글放솜의灸라</ab>
+<ab xml:id="c122R03" type="column" n="R03">괴게물닌거든그궁글졔털로질고졔똥乙말</ab>
+<ab xml:id="c122R04" type="column" n="R04">르라　손톱의거물녀셰옴거든남졍이먀</ab>
+<ab xml:id="c122R05" type="column" n="R05">당겁질이나쟈리겁질이나合와眞油의부르라</ab>
+<ab xml:id="c122R06" type="column" n="R06">七十七諸虫咬傷</ab>
+<ab xml:id="c122R07" type="column" n="R07">배얌의게물니거든牛骨烟乙당쳐의쬐이라</ab>
+<ab xml:id="c122R08" type="column" n="R08">太葉汁乙먹고말르라　地龍을즙지어붓쳐라</ab>
+<ab xml:id="c122R09" type="column" n="R09">蛇毒이五臟의들거ᄒᆞᆫ의醋이나眞油나만히머</ab>
+<ab xml:id="c122R10" type="column" n="R10">으라　이슬아지세날금乙즙디어붓쳐라</ab>
+<pb n="123" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126902"/>
+<ab xml:id="c123R01" type="column" n="R01">진의게물<hi rend="small">니거</hi>든雞糞乙바르라　蒜子乙즙</ab>
+<ab xml:id="c123R02" type="column" n="R02">디붓쳐라　검의게물이여든桑皮乙즙지어汁</ab>
+<ab xml:id="c123R03" type="column" n="R03">내바르라酒乙醉토록머그라　벌이게쏘이거</ab>
+<ab xml:id="c123R04" type="column" n="R04">든술지겡乙바르라　<hi rend="small">빗</hi>붓을乙글거바르라</ab>
+<ab xml:id="c123R05" type="column" n="R05">七十八蠱毒</ab>
+<ab xml:id="c123R06" type="column" n="R06">고독은그물먹고病이나가슴과배흘알흐며<hi rend="small">吐라</hi></ab>
+<ab xml:id="c123R07" type="column" n="R07">血ᄒᆞ며밋흐로피나며주나니그늘머러지五味</ab>
+<ab xml:id="c123R08" type="column" n="R08">乙머그면죽ᄂᆞ니라　이病인줄아ᄂᆞᆫ法은물</ab>
+<ab xml:id="c123R09" type="column" n="R09">의즙을마ᄃᆞ면침이안고날太乙머그면미</ab>
+<ab xml:id="c123R10" type="column" n="R10">리티아니ᄒᆞ고白班乙머그면맛시달고鷄卵을ᄉᆞᆯ</ab>
+<pb n="124" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126903"/>
+<ab xml:id="c124R01" type="column" n="R01">日夜ᄭᅧ病人의입의물려다가밤든후의빼</ab>
+<ab xml:id="c124R02" type="column" n="R02">이다그雞卵乙ᄒᆞᆫ이술마쳐아찬의보면그어져</ab>
+<ab xml:id="c124R03" type="column" n="R03">흐드려디면이병이라</ab>
+<ab xml:id="c124R04" type="column" n="R04">노흘을보아ᄂᆞᆫ법은챵하돌을汁녀뎌먹이고더</ab>
+<ab xml:id="c124R05" type="column" n="R05">러病人의자리아래녀혀두면病人이스스로그</ab>
+<ab xml:id="c124R06" type="column" n="R06">노흘난곳의발흠乙부를거시니이제그노흘</ab>
+<ab xml:id="c124R07" type="column" n="R07">乙난곳의災厄乙불녀불으듸이머련것본듸</ab>
+<ab xml:id="c124R08" type="column" n="R08">네집머려저의도로가져가라ᄒᆞ면죽지ᄂᆞ니라</ab>
+<ab xml:id="c124R09" type="column" n="R09">甘草乙다려머그면벌레ᄀᆞ입을나ᄂᆞ니라</ab>
+<ab xml:id="c124R10" type="column" n="R10">쥐방울乙다혀머그라　蚕卵紙조희을合와和水飲</ab>
+<pb n="125" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126904"/>
+<ab xml:id="c125R01" type="column" n="R01">燒酒乙長服ᄒᆞ라地龍七介乙자바초의ᄒᆞᆫ듸맛</ab>
+<ab xml:id="c125R02" type="column" n="R02">가머그면죽게되야도사라나ᄂᆞ니라</ab>
+<ab xml:id="c125R03" type="column" n="R03">七十九腎氣窮窘</ab>
+<ab xml:id="c125R04" type="column" n="R04">신긔호도ᄒᆞ거든精益丸乙朝々三丸식머그라秃</ab>
+<ab xml:id="c125R05" type="column" n="R05">鷄丸乙空心五丸式머그라</ab>
+<ab xml:id="c125R06" type="column" n="R06">八十汗症</ab>
+<ab xml:id="c125R07" type="column" n="R07">양이허ᄒᆞ면虛汗나고음이허ᄒᆞ<hi rend="small">면</hi>잠든후의</ab>
+<ab xml:id="c125R08" type="column" n="R08">逃汗이나ᄂᆞ니긔별다려머그라긔울보리을</ab>
+<ab xml:id="c125R09" type="column" n="R09">ᄃᆞ려머그라</ab>
+<ab xml:id="c125R10" type="column" n="R10">八十一睡<unclear>眠</unclear></ab>
+<pb n="126" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126905"/>
+<ab xml:id="c126R01" type="column" n="R01">잠업슨症의ᄂᆞᆫ側栢葉乙드려머그라삼음교과</ab>
+<ab xml:id="c126R02" type="column" n="R02">상구穴을七壯과灸라　잠만은거슨뫼조</ab>
+<ab xml:id="c126R03" type="column" n="R03">시乙<hi rend="small">酸棗俗名｜촌명이라</hi>다려머그라더부라게도가라무쳐乙</ab>
+<ab xml:id="c126R04" type="column" n="R04">흘텨머그라百會와신회乙七壯式灸라</ab>
+<ab xml:id="c126R05" type="column" n="R05">八十二愆忘</ab>
+<ab xml:id="c126R06" type="column" n="R06">건망은니즘된증이니白茯苓과遠志와石菖</ab>
+<ab xml:id="c126R07" type="column" n="R07">蒲乙各一戔식丸지어머그라드려도머그라</ab>
+<ab xml:id="c126R08" type="column" n="R08">남의술흘웃기셰녀혀님흐라미<hi rend="small">々</hi>지汁乙머그</ab>
+<ab xml:id="c126R09" type="column" n="R09">라　百會穴乙五十壯灸라七月十日어게도흐니라</ab>
+<ab xml:id="c126R10" type="column" n="R10">八十三使酒</ab>
+<pb n="127" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126906"/>
+<ab xml:id="c127R01" type="column" n="R01">飲酒之醒ᄒᆞ거든葛葉共花汁이니면강으</ab>
+<ab xml:id="c127R02" type="column" n="R02">ᄒᆡ盧乙和酒飲之</ab>
+<ab xml:id="c127R03" type="column" n="R03">八十四禁酒</ab>
+<ab xml:id="c127R04" type="column" n="R04">禁酒法은鷹屎乙和酒飲之</ab>
+<ab xml:id="c127R05" type="column" n="R05">거걸녀머그라</ab>
+<pb n="128" facs="https://archives.hangeul.go.kr/ko/M000000591/api/archv/image/1126907"/></div></body></text></TEI>

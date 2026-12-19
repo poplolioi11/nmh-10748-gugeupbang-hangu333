@@ -1,0 +1,44 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《救急方》구급방（朝鮮時代抄本，韓國國立韓文博物館，한구 333） / Gugeupbang — A Korean Manuscript on Emergency Care in Hangul and Hanja",
+  "doi": "10.5281/zenodo.25422631",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "韓國醫學史",
+    "History of Korean medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "急救史",
+    "History of first aid",
+    "朝鮮時代",
+    "Joseon dynasty",
+    "醫學手稿",
+    "Medical manuscripts",
+    "韓國諺文",
+    "Hangul",
+    "漢字",
+    "Hanja",
+    "韓語史",
+    "History of the Korean language",
+    "古文字學",
+    "Palaeography",
+    "數位人文",
+    "Digital humanities",
+    "구급방",
+    "한글 필사본"
+  ],
+  "repository-code": "https://github.com/poplolioi11/nmh-10748-gugeupbang-hangu333",
+  "license": "CC-BY-4.0"
+}
